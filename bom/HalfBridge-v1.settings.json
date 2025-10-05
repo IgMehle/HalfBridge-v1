@@ -1,0 +1,49 @@
+{
+    "type": "InteractiveHtmlBom settings",
+    "version": 1,
+    "pcbmetadata": {
+        "title": "HalfBridge-v1",
+        "revision": "",
+        "company": "",
+        "date": "2025-05-26 21:48:03"
+    },
+    "settings": {
+        "canvaslayout": "FB",
+        "bomlayout": "left-right",
+        "bommode": "grouped",
+        "checkboxes": [
+            "Sourced",
+            "Placed"
+        ],
+        "checkboxStoredRefs": {
+            "Sourced": "170,28,3,90,122,98,164,44,126,124,119,47,45,68,141,91,60,69,107,15,130,40,150,64,23,73,154,166,11,87,133,82,57,46,137,178,99,0,66,32,38,169,149,156,116,165,92,10,191,172,7,155,85,12,9,145,140,26,127,84,80,97,36,71,20,30,86,167,33,138,171,176,185,16,96,48,37,160,79,108,159,112,181,182,77,13,78,53,102,88,148,100,121,186,180,105,152,101,51,62,129,113,147,67,132,52,31,142,5,144,109,188,22,187,157,74,173,174,6,58,151,118,8,190,146,139,184,114",
+            "Placed": ""
+        },
+        "darkMode": false,
+        "highlightpin1": "none",
+        "redrawOnDrag": true,
+        "boardRotation": 0,
+        "offsetBackRotation": false,
+        "renderPads": true,
+        "renderReferences": true,
+        "renderValues": true,
+        "renderSilkscreen": true,
+        "renderFabrication": false,
+        "renderDnpOutline": false,
+        "renderTracks": false,
+        "renderZones": false,
+        "columnOrder": [
+            "checkboxes",
+            "References",
+            "Value",
+            "Footprint",
+            "Potencia",
+            "Tension",
+            "Quantity"
+        ],
+        "hiddenColumns": [],
+        "netColors": {},
+        "markWhenChecked": "",
+        "highlightRowOnClick": false
+    }
+}

@@ -1,0 +1,138 @@
+	Sourced	Placed	References	Value	Footprint	Potencia	Tension	Quantity
+1	✓		C25, C28, C31, C34, C35, C36, C38, C40, C41, C42, C43	100n	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			11
+2	✓		C6, C7, C44, C45	220u	CP_Radial_D18.0mm_P7.50mm		200V	4
+3	✓		C8, C9, C27	1n	C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4		3kV	3
+4	✓		C1, C2	2200u	CP_Radial_D35.0mm_P10.00mm_SnapIn		200V	2
+5	✓		C3, C4	100n	C_Rect_L13.0mm_W5.0mm_P10.00mm_FKS3_FKP3_MKS4		250V	2
+6	✓		C10, C19	4n7	C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4		1kV	2
+7	✓		C11, C12	470p	C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4		630V	2
+8	✓		C14, C15	C	C_Rect_L16.5mm_W5.0mm_P15.00mm_MKT			2
+9	✓		C16, C17	C	C_Rect_L11.5mm_W5.0mm_P10.00mm_MKT			2
+10	✓		C32, C33	100u	CP_Radial_D8.0mm_P5.00mm			2
+11	✓		C5	220n	C_Rect_L24.0mm_W7.0mm_P22.50mm_MKT		630V	1
+12	✓		C13	1n	C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4		1kV	1
+13	✓		C18	1n	C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4		630V	1
+14	✓		C20	22u	CP_Radial_D10.0mm_P7.50mm		450V	1
+15	✓		C21	100u	CP_Radial_D6.3mm_P2.50mm			1
+16	✓		C22	47u	CP_Radial_D10.0mm_P7.50mm		25V	1
+17	✓		C23	100n	C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4			1
+18	✓		C24	470u	CP_Radial_D10.0mm_P7.50mm		25V	1
+19	✓		C26	47u	CP_Radial_D6.3mm_P2.50mm			1
+20	✓		C29	2n2	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			1
+21	✓		C30	4u7	CP_Radial_D6.3mm_P2.50mm			1
+22	✓		C37	10n	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			1
+23	✓		C39	100p	C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			1
+24	✓		R19, R20, R21, R29, R31	1k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			5
+25	✓		R22, R23, R27, R30, R35	10k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			5
+26	✓		R7, R17, R18	22	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			3
+27	✓		R11, R12, R33	33	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	1W		3
+28	✓		R15, R24, R32	4k7	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			3
+29	✓		R1, R2	150k	R_Axial_DIN0309_L9.0mm_D3.2mm_P5.08mm_Vertical	2W		2
+30	✓		R4, R5	470k	R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical	1W		2
+31	✓		R6, R36	10k	R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical	2W		2
+32	✓		R8, R26	12k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			2
+33	✓		R28, R38	180k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			2
+34	✓		R3	0,22	R_Axial_DIN0516_L15.5mm_D5.0mm_P20.32mm_Horizontal	3W		1
+35	✓		R9	3k9	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			1
+36	✓		R10	100	R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical			1
+37	✓		R13	330	R_Axial_DIN0411_L9.9mm_D3.6mm_P5.08mm_Vertical	3W		1
+38	✓		R14	10k	R_Axial_DIN0309_L9.0mm_D3.2mm_P5.08mm_Vertical	3W		1
+39	✓		R16	10	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			1
+40	✓		R25	470	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			1
+41	✓		R34	39k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			1
+42	✓		R37	150k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal	1W		1
+43	✓		L1	60u	Transformer_Breve_TEZ-35x42			1
+44	✓		L2	10u	L_Radial_D18.0mm_P10.00mm			1
+45	✓		L3	1000u	L_Toroid_Vertical_L17.8mm_W8.1mm_P7.62mm_Bourns_5700			1
+46	✓		D8, D9, D10	UF4007	D_DO-41_SOD81_P10.16mm_Horizontal			3
+47	✓		D1, D2	MBR1660	TO-220-3_Vertical			2
+48	✓		D6, D7	MUR160	D_DO-41_SOD81_P10.16mm_Horizontal			2
+49	✓		D3	KBU-8M	Diode_Bridge_19.0x3.5x10.0mm_P5.0mm			1
+50	✓		D4	1N4936	D_DO-41_SOD81_P10.16mm_Horizontal			1
+51	✓		D5	1N4736A	D_DO-41_SOD81_P10.16mm_Horizontal			1
+52	✓		U4, U6	LM358	DIP-8_W7.62mm_LongPads			2
+53	✓		U1	TOP201YAI	TO-220-3_Vertical			1
+54	✓		U2	SG3525	DIP-16_W7.62mm_LongPads			1
+55	✓		U3	IR2110	DIP-14_W7.62mm_LongPads			1
+56	✓		U5	IL300	DIP-8_W7.62mm_LongPads			1
+57	✓		U7	LM324	DIP-14_W7.62mm_LongPads			1
+58	✓		U8	TL431LP	TO-92_Inline_Wide			1
+59	✓		F1	Fuse 4A	Fuseholder_Clip-5x20mm_Bel_FC-203-22_Lateral_P17.80x5.00mm_D1.17mm_Horizontal			1
+60			TP7, TP12, TP45	VRET	TestPoint_Loop_D2.50mm_Drill1.0mm			3
+61	✓		DQ1, DQ2	MUR460	D_DO-201AD_P15.24mm_Horizontal			2
+62	✓		Q1, Q2	IRF840	TO-247-3_Vertical			2
+63	✓		RC2, RC3	100k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			2
+64	✓		RFB1, RFB2	33k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			2
+65			TP6, TP43	VS1	TestPoint_Loop_D2.50mm_Drill1.0mm			2
+66			TP42, TP44	VS2	TestPoint_Loop_D2.50mm_Drill1.0mm			2
+67	✓		CC1	10n	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			1
+68	✓		CC2	100n	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			1
+69	✓		CC3	1n	C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2			1
+70	✓		FL1	Filter_EMI_CommonMode	L_CommonMode_Toroid_Vertical_L30.5mm_W15.2mm_Px10.16mm_Py20.32mm_Bourns_8100			1
+71	✓		J1	220 VAC	TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal			1
+72	✓		J2	SALIDA	TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal			1
+73	✓		J3	SETPOINT	TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal			1
+74	✓		J4	12V	TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal			1
+75	✓		J5	Encendido	TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal			1
+76	✓		J6	PFC_IN	TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal			1
+77	✓		J7	PFC_OUT	TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal			1
+78			JP1	VAUX	PinHeader_1x02_P2.54mm_Vertical			1
+79			JP2	SOURCEH	PinHeader_1x02_P2.54mm_Vertical			1
+80			JP3	GND1	PinHeader_1x02_P2.54mm_Vertical			1
+81			JP4	GATEH	PinHeader_1x02_P2.54mm_Vertical			1
+82			JP5	GATEL	PinHeader_1x02_P2.54mm_Vertical			1
+83			JP6	CTRL	PinHeader_1x02_P2.54mm_Vertical			1
+84			JP7	5V	PinHeader_1x02_P2.54mm_Vertical			1
+85			JP8	VCC1	PinHeader_1x02_P2.54mm_Vertical			1
+86			JP9	VDDA	PinHeader_1x02_P2.54mm_Vertical			1
+87			JP10	IS	PinHeader_1x02_P2.54mm_Vertical			1
+88			JP11	SETP	PinHeader_1x02_P2.54mm_Vertical			1
+89			JP12	OUTB	PinHeader_1x02_P2.54mm_Vertical			1
+90			JP13	OUTA	PinHeader_1x02_P2.54mm_Vertical			1
+91			JP14	VO	PinHeader_1x02_P2.54mm_Vertical			1
+92			JP15	ICC	PinHeader_1x02_P2.54mm_Vertical			1
+93	✓		Q3	BC550	TO-92_Inline_Wide			1
+94			Rbias1	470k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			1
+95	✓		RC1	10k	HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal			1
+96	✓		RV1	S14K250	RV_Disc_D15.5mm_W5.2mm_P7.5mm			1
+97	✓		TH1	Thermistor_NTC	RV_Disc_D7mm_W4.2mm_P5mm			1
+98			TP1	VMID	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+99			TP2	GNDPWR	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+100			TP3	VIN	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+101			TP4	VCBL	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+102			TP5	SH	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+103			TP8	VDIODOS	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+104			TP9	VO	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+105			TP10	NEUTRO	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+106			TP11	TIERRA	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+107			TP13	EMI1	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+108			TP14	EMI2	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+109			TP15	GND_LINEA	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+110			TP16	VDC_LINEA	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+111			TP17	VAUX	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+112			TP18	VFB	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+113			TP19	VREF	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+114			TP20	RT	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+115			TP21	CT	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+116			TP22	INV IN	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+117			TP23	COMP	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+118			TP24	OUTA	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+119			TP25	OUTB	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+120			TP26	VBOOT	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+121			TP27	VCCLOW	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+122			TP28	HIGH OUT	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+123			TP29	LOW OUT	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+124			TP30	GATEH	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+125			TP31	GATEL	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+126			TP32	SOURCEH	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+127			TP33	CONTROL	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+128			TP34	VFB2	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+129			TP35	VFB1	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+130			TP36	RFB1	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+131			TP37	ICC	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+132			TP38	KDAC	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+133			TP39	KIS	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+134			TP40	DAC	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+135			TP41	KVO	TestPoint_Loop_D2.50mm_Drill1.0mm			1
+136			TRX1	~	Transformer_Breve_TEZ-47x57			1
+137			HS1, HS2	Disipador	Heatsink_Fischer_SK104-STCB_35x13mm__2xDrill3.5mm_ScrewM3			2

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "HalfBridge-v1")(type "KiCad")(uri "${KIPRJMOD}/HalfBridge-v1.kicad_sym")(options "")(descr ""))
+)
