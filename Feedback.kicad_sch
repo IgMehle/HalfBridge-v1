@@ -5,395 +5,6 @@
 	(uuid "2c260a14-6d87-4ac7-a48d-be37ec4eef3c")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Amplifier_Operational:LM324"
-			(pin_names
-				(offset 0.127)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "LM324"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.27 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
-				(at 1.27 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Low-Power, Quad-Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "quad opamp"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x8.7mm*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm* SSOP*5.3x6.2mm*P0.65mm* MSOP*3x3mm*P0.5mm*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "LM324_1_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "LM324_2_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "LM324_3_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "LM324_4_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "LM324_5_1"
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Amplifier_Operational:LM358"
 			(pin_names
 				(offset 0.127)
@@ -1166,7 +777,7 @@
 				)
 			)
 		)
-		(symbol "Isolator_Analog:IL300"
+		(symbol "Isolator:PC817"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1174,7 +785,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at -5.08 10.16 0)
+				(at -5.08 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1182,8 +793,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "IL300"
-				(at 0 10.16 0)
+			(property "Value" "PC817"
+				(at 0 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1191,8 +802,19 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at -7.62 7.62 0)
+			(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+				(at -5.08 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1201,17 +823,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "http://www.vishay.com/docs/83622/il300.pdf"
-				(at -5.08 10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "Isolated Linear Photocoupler, High Gain, Wideband, DIP8/SMD-DIP8"
+			(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1220,7 +832,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Isolated Linear Photocoupler"
+			(property "ki_keywords" "NPN DC Optocoupler"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1229,7 +841,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm* DIP*W10.16mm* SMDIP*W7.62mm* SMDIP*W9.53mm* SMDIP*W11.48mm*"
+			(property "ki_fp_filters" "DIP*W7.62mm*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1238,10 +850,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "IL300_0_1"
+			(symbol "PC817_0_1"
 				(rectangle
-					(start -5.08 8.89)
-					(end 5.08 -8.89)
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1252,7 +864,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.302 -4.318) (xy -1.778 -4.318)
+						(xy -3.175 -0.635) (xy -1.905 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -1264,7 +876,91 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 4.318) (xy -3.302 4.318)
+						(xy 2.54 0.635) (xy 4.445 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -2.54) (xy 2.54 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905) (xy 2.54 -1.905) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635) (xy -3.175 0.635) (xy -1.905 0.635) (xy -2.54 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -1276,19 +972,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 4.318) (xy -3.302 4.318)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -7.239) (xy 0 -7.874)
+						(xy -0.508 -0.508) (xy 0.762 -0.508) (xy 0.381 -0.635) (xy 0.381 -0.381) (xy 0.762 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1300,7 +984,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -5.969) (xy 0 -6.604)
+						(xy -0.508 0.508) (xy 0.762 0.508) (xy 0.381 0.381) (xy 0.381 0.635) (xy 0.762 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1312,151 +996,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -4.699) (xy 0 -5.334)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.429) (xy 0 -4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.159) (xy 0 -2.794)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.889) (xy 0 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.381) (xy 0 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.651) (xy 0 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.921) (xy 0 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 4.191) (xy 0 3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.461) (xy 0 4.826)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 6.731) (xy 0 6.096)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 8.001) (xy 0 7.366)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 0.762) (xy 3.302 0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.302 -5.842) (xy -2.54 -4.318) (xy -1.778 -5.842)
+						(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651) (xy 3.048 -1.651)
 					)
 					(stroke
 						(width 0)
@@ -1464,300 +1004,10 @@
 					)
 					(fill
 						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 5.842) (xy -2.54 4.318) (xy -3.302 5.842)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 5.842) (xy -2.54 4.318) (xy -3.302 5.842)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.397 4.953) (xy -0.635 4.191) (xy -0.635 4.191)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.397 4.953) (xy -0.635 4.191) (xy -0.635 4.191)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.381 -3.683) (xy -1.143 -4.445) (xy -1.143 -4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.381 -3.683) (xy -1.143 -4.445) (xy -1.143 -4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.397) (xy 1.27 0.635) (xy 1.27 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.397) (xy 1.27 0.635) (xy 1.27 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 -0.762) (xy 2.54 0.762) (xy 3.302 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -2.54 -2.54) (xy -2.54 -7.62) (xy -5.08 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 7.62) (xy -2.54 7.62) (xy -2.54 2.54) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 2.54 5.08) (xy 2.54 -5.08) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.143 -4.445) (xy -0.889 -3.937) (xy -0.635 -4.191) (xy -1.143 -4.445) (xy -1.143 -4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.143 -4.445) (xy -0.889 -3.937) (xy -0.635 -4.191) (xy -1.143 -4.445) (xy -1.143 -4.445)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 4.191) (xy -0.889 4.699) (xy -1.143 4.445) (xy -0.635 4.191) (xy -0.635 4.191)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 4.191) (xy -0.889 4.699) (xy -1.143 4.445) (xy -0.635 4.191) (xy -0.635 4.191)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0.635) (xy 1.016 1.143) (xy 0.762 0.889) (xy 1.27 0.635) (xy 1.27 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0.635) (xy 1.016 1.143) (xy 0.762 0.889) (xy 1.27 0.635) (xy 1.27 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.397 4.191) (xy -0.635 3.429) (xy -0.889 3.937) (xy -1.143 3.683) (xy -0.635 3.429) (xy -0.635 3.429)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.397 4.191) (xy -0.635 3.429) (xy -0.889 3.937) (xy -1.143 3.683) (xy -0.635 3.429) (xy -0.635 3.429)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.381 -4.445) (xy -1.143 -5.207) (xy -0.889 -4.699) (xy -0.635 -4.953) (xy -1.143 -5.207)
-						(xy -1.143 -5.207)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.381 -4.445) (xy -1.143 -5.207) (xy -0.889 -4.699) (xy -0.635 -4.953) (xy -1.143 -5.207)
-						(xy -1.143 -5.207)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0.635) (xy 1.27 -0.127) (xy 1.016 0.381) (xy 0.762 0.127) (xy 1.27 -0.127) (xy 1.27 -0.127)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0.635) (xy 1.27 -0.127) (xy 1.016 0.381) (xy 0.762 0.127) (xy 1.27 -0.127) (xy 1.27 -0.127)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 			)
-			(symbol "IL300_1_1"
+			(symbol "PC817_1_1"
 				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -1777,7 +1027,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 7.62 0)
+					(at -7.62 -2.54 0)
 					(length 2.54)
 					(name "~"
 						(effects
@@ -1795,7 +1045,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -2.54 0)
+					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name "~"
 						(effects
@@ -1813,7 +1063,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 -7.62 0)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name "~"
 						(effects
@@ -1823,78 +1073,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 2.54 180)
-					(length 2.54) hide
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 0 180)
-					(length 2.54) hide
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2052,208 +1230,6 @@
 					(at 2.54 0 180)
 					(length 2.54)
 					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Transistor_BJT:BC550"
-			(pin_names
-				(offset 0) hide)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BC550"
-				(at 5.08 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-				(at 5.08 -1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "0.1A Ic, 45V Vce, Small Signal NPN Transistor, TO-92"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "NPN Transistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "TO?92*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "BC550_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BC550_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 5.08)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2654,114 +1630,168 @@
 				)
 			)
 		)
+		(symbol "power:VSSA"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VSSA"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VSSA\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VSSA_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.27) (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "VSSA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(junction
-		(at 60.325 92.71)
+		(at 125.73 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0122f6aa-4351-417f-abb7-44cc90afc8af")
+		(uuid "02480367-c347-44e7-856c-b64b9ee5e776")
 	)
 	(junction
-		(at 191.135 66.675)
+		(at 230.505 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "121d1a46-ef86-4fab-995a-d873b6097eaa")
+		(uuid "17d62125-02fe-4679-b7b1-744125b5e5c4")
 	)
 	(junction
-		(at 234.95 68.58)
+		(at 161.29 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f9b9752-1070-457c-8e18-bda6d3b29fb6")
+	)
+	(junction
+		(at 230.505 140.335)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "278e2486-f02f-495d-87e1-a7a38547fa6d")
 	)
 	(junction
-		(at 139.065 162.56)
+		(at 129.54 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2843dda0-852e-49b8-9d4b-f99d9e53030f")
+		(uuid "2c90b561-ec84-4e09-b05d-4e397122aae3")
 	)
 	(junction
-		(at 133.985 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3226b6f4-a7ef-4e78-9a56-7c9d4325363f")
-	)
-	(junction
-		(at 83.82 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "410095b2-45e3-4d01-8f86-33005dd21d4c")
-	)
-	(junction
-		(at 129.54 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44a20c86-1a33-46b5-b9fc-9fbb62a2d0fe")
-	)
-	(junction
-		(at 60.325 103.505)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44ee440f-84e3-49dd-8072-9892302be641")
-	)
-	(junction
-		(at 254.635 76.835)
+		(at 250.19 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4824f049-242b-488d-a4bc-ab2bf35be540")
 	)
 	(junction
-		(at 149.86 46.99)
+		(at 105.41 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4c024cd6-322d-4788-bc58-1ebafa9c030c")
+		(uuid "555da45f-4d06-4954-a649-53d513d0a4eb")
 	)
 	(junction
-		(at 36.195 106.045)
+		(at 129.54 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "56d6089e-8bfa-423f-852a-c2c614ca3919")
-	)
-	(junction
-		(at 98.425 79.375)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "62effbae-271c-4eb6-a301-0d699994dc36")
-	)
-	(junction
-		(at 118.11 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6da7a502-26af-438f-9dce-e17984f5601d")
+		(uuid "6992b109-fd05-4d0a-b6a0-b274a9b9b611")
 	)
 	(junction
 		(at 118.11 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6e32ff64-b271-4348-91c7-d563fb1de7ac")
-	)
-	(junction
-		(at 129.54 66.675)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "70a01155-0f02-431f-8061-7334ce9c272c")
-	)
-	(junction
-		(at 139.065 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "70dfe504-ea49-4011-affb-47baa8b7eeaa")
-	)
-	(junction
-		(at 250.825 106.045)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76556a0c-64d8-434a-9f96-8ed7ec0bd3d8")
-	)
-	(junction
-		(at 198.755 108.585)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "788af9f2-d926-421b-be72-52e01d3c2c20")
+		(uuid "6ffb0cf6-988d-488c-85c8-01c5625d4686")
 	)
 	(junction
 		(at 108.585 162.56)
@@ -2770,70 +1800,40 @@
 		(uuid "791ee800-63dd-44f3-a18d-45f457e95f36")
 	)
 	(junction
-		(at 118.11 97.155)
+		(at 118.11 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7992a13b-cd84-4261-b66a-3ee0ec3a8003")
+		(uuid "8019110c-8088-4fc7-ac35-aa2b9672b15e")
 	)
 	(junction
-		(at 133.985 162.56)
+		(at 146.05 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7e9c33d1-07aa-4e6f-be8e-fdf070d96122")
+		(uuid "81bcad91-085c-4b17-a9a1-d3768dcb1102")
 	)
 	(junction
-		(at 36.195 113.665)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "872aba4a-afd5-43f8-9d77-05700b919d1e")
-	)
-	(junction
-		(at 169.545 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a2f85b5-3a30-4186-9348-a56beb7ed605")
-	)
-	(junction
-		(at 219.075 79.375)
+		(at 214.63 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "91ffb88b-d343-4508-82f1-af8d6485ec00")
 	)
 	(junction
-		(at 118.11 78.74)
+		(at 62.23 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "93b25667-ef62-4042-a32e-146cd58f5644")
+		(uuid "b2212528-102a-450c-af6f-eb812c93e625")
 	)
 	(junction
-		(at 52.705 160.655)
+		(at 62.23 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9673f036-87fb-4bfe-8d07-6cfab00c0242")
+		(uuid "b2e5a647-3c0a-456b-8ee5-506d9ce0ad3e")
 	)
 	(junction
-		(at 216.535 108.585)
+		(at 129.54 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a49cfd7b-ddef-4d4e-bde0-982b44560df4")
-	)
-	(junction
-		(at 226.06 38.735)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a90e89ee-35bc-4296-88a2-9166f489ee54")
-	)
-	(junction
-		(at 52.705 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3859fa7-1a47-4271-afaa-85cc5cdf4091")
-	)
-	(junction
-		(at 87.63 79.375)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c1dcb2ec-cc02-4abc-acbe-eee81495ae9a")
+		(uuid "ba626ef8-a8c2-4256-8297-522d5a722422")
 	)
 	(junction
 		(at 108.585 181.61)
@@ -2842,120 +1842,68 @@
 		(uuid "c735ef0a-727a-488c-8f0c-9fe4eed93144")
 	)
 	(junction
-		(at 149.86 64.135)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cd416996-42f4-4dbb-b85b-c93881ee917b")
-	)
-	(junction
-		(at 98.425 97.155)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d09fa9ed-4d2f-4e4e-8ff2-f65b1c3e0a4d")
-	)
-	(junction
-		(at 149.86 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d10f916f-d09c-45a6-aa57-130e572e6750")
-	)
-	(junction
-		(at 250.825 41.275)
+		(at 195.58 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d62b97a8-4e7b-4c48-8394-2f4d9b6c34a1")
 	)
 	(junction
-		(at 234.315 122.555)
+		(at 72.39 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e4abb959-7ae7-41d0-80ae-144effa6f40b")
+		(uuid "ea9c099c-63c6-4540-90eb-ab0dc365a540")
 	)
 	(junction
-		(at 207.645 72.39)
+		(at 129.54 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f12b827b-cebc-410b-8dcd-2f36bdd56882")
+	)
+	(junction
+		(at 203.2 144.145)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f244d097-8a6a-40fe-afff-6fe61326f016")
 	)
 	(junction
-		(at 234.95 79.375)
+		(at 163.83 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f8af357a-451d-41ba-b567-a16abba2aa5c")
+		(uuid "fd200ef4-b324-4d0c-ac40-69fc2fcea970")
 	)
 	(wire
 		(pts
-			(xy 188.595 66.675) (xy 191.135 66.675)
+			(xy 105.41 50.8) (xy 111.76 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00106389-6b72-4a9d-be52-3a88db31f0d3")
+		(uuid "03a4e027-853c-4fed-a618-d2433a1c422c")
 	)
 	(wire
 		(pts
-			(xy 87.63 79.375) (xy 87.63 83.185)
+			(xy 168.91 96.52) (xy 168.91 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "022c629f-a3b3-47cf-9806-8a3711304b2d")
+		(uuid "0461aee2-ac44-4849-b8dd-0df42455b858")
 	)
 	(wire
 		(pts
-			(xy 78.105 84.455) (xy 80.645 84.455)
+			(xy 62.23 46.99) (xy 72.39 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "069f58d7-880c-4954-990f-a64d97bc6a56")
+		(uuid "0c8ffdcf-f1ca-4e8a-8d84-7fc9c6fdc967")
 	)
 	(wire
 		(pts
-			(xy 118.11 181.61) (xy 118.11 179.705)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e228e44-b847-41bb-a86b-b87c459c9ae8")
-	)
-	(wire
-		(pts
-			(xy 250.825 100.965) (xy 250.825 106.045)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f2cf407-f4b4-42d1-8cf1-4b58495cee21")
-	)
-	(wire
-		(pts
-			(xy 53.34 103.505) (xy 60.325 103.505)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f7e0daf-cc06-4cc2-a5bb-27875a2570e0")
-	)
-	(wire
-		(pts
-			(xy 72.39 50.8) (xy 75.565 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1133555d-e3d5-4330-adca-8ee2a456639b")
-	)
-	(wire
-		(pts
-			(xy 207.645 58.42) (xy 207.645 61.595)
+			(xy 203.2 130.175) (xy 203.2 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2975,17 +1923,27 @@
 	)
 	(wire
 		(pts
-			(xy 191.135 88.9) (xy 191.135 90.805)
+			(xy 161.29 96.52) (xy 161.29 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "16fa2b07-45d8-4f53-aaa7-9c5f71d45bbb")
+		(uuid "1416bfa7-655e-483c-89bf-a8d2e32e717f")
 	)
 	(wire
 		(pts
-			(xy 234.95 68.58) (xy 234.95 79.375)
+			(xy 121.92 69.85) (xy 129.54 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a737465-e79c-4301-8de2-2e9c24857d1b")
+	)
+	(wire
+		(pts
+			(xy 230.505 140.335) (xy 230.505 151.13)
 		)
 		(stroke
 			(width 0)
@@ -2995,13 +1953,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 60.325) (xy 83.82 61.595)
+			(xy 129.54 162.56) (xy 146.05 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1ba8f92a-52b1-4b4b-843a-7ca3be7d50c8")
+		(uuid "1b98f74c-17d4-45a3-863d-55bc42145fc2")
 	)
 	(wire
 		(pts
@@ -3025,53 +1983,23 @@
 	)
 	(wire
 		(pts
-			(xy 98.425 97.155) (xy 98.425 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20c56928-27ff-4e5a-9a23-41795790366f")
-	)
-	(wire
-		(pts
-			(xy 149.86 45.085) (xy 149.86 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "238db2a0-921d-4f19-8870-247a2c689e19")
-	)
-	(wire
-		(pts
-			(xy 191.77 38.735) (xy 226.06 38.735)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23c28ef8-cd21-44c5-9195-4ecc19f9dada")
-	)
-	(wire
-		(pts
-			(xy 53.34 108.585) (xy 55.245 108.585)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23dc726e-0b52-493e-8745-286f82184c3c")
-	)
-	(wire
-		(pts
-			(xy 250.825 20.955) (xy 250.825 22.86)
+			(xy 195.58 40.005) (xy 195.58 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2422a029-233d-406f-a797-8e613838e9d2")
+	)
+	(wire
+		(pts
+			(xy 88.9 72.39) (xy 88.9 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "242d86a5-d057-4e89-9ad8-aa303a16c772")
 	)
 	(wire
 		(pts
@@ -3085,7 +2013,17 @@
 	)
 	(wire
 		(pts
-			(xy 219.075 79.375) (xy 222.25 79.375)
+			(xy 246.38 113.03) (xy 246.38 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c3f4b4-ae27-41dd-87f8-ebf4db34d226")
+	)
+	(wire
+		(pts
+			(xy 214.63 151.13) (xy 217.805 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3095,27 +2033,17 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 162.56) (xy 118.11 164.465)
+			(xy 72.39 46.99) (xy 72.39 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25f61c82-203e-4b5d-8095-d79eece9b31d")
+		(uuid "251cc106-7672-496a-b3ef-9c80865b98e1")
 	)
 	(wire
 		(pts
-			(xy 113.665 78.74) (xy 118.11 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "267715a5-4fd5-4c68-9f13-7539e3176ac2")
-	)
-	(wire
-		(pts
-			(xy 250.825 41.275) (xy 250.825 43.815)
+			(xy 195.58 69.85) (xy 195.58 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3125,7 +2053,17 @@
 	)
 	(wire
 		(pts
-			(xy 186.055 151.765) (xy 186.055 160.02)
+			(xy 247.65 153.67) (xy 250.825 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29352e39-8fb0-41b4-9fbe-cb502cc5d7d3")
+	)
+	(wire
+		(pts
+			(xy 129.54 97.79) (xy 129.54 106.045)
 		)
 		(stroke
 			(width 0)
@@ -3135,47 +2073,37 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 57.785) (xy 118.11 63.5)
+			(xy 161.29 95.25) (xy 147.32 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2ccae7b6-9f95-4b98-a13f-bf51680156ab")
+		(uuid "29b41638-33ea-4690-853a-fe58abe1c9cd")
 	)
 	(wire
 		(pts
-			(xy 36.195 113.665) (xy 36.195 106.045)
+			(xy 129.54 162.56) (xy 129.54 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2e832fbb-84a9-41bd-ad6d-5791c26ba7a5")
+		(uuid "2e3c4eca-1cf1-4512-ba8d-8688fa9638fd")
 	)
 	(wire
 		(pts
-			(xy 133.985 181.61) (xy 139.065 181.61)
+			(xy 62.23 85.09) (xy 62.23 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2facd0d4-68bd-447f-b679-b29bcecc9283")
+		(uuid "30895942-2ab4-4f52-a77f-be073759c90b")
 	)
 	(wire
 		(pts
-			(xy 139.065 180.34) (xy 139.065 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fbe2b8b-5716-4163-8407-3656764b2f1d")
-	)
-	(wire
-		(pts
-			(xy 207.645 72.39) (xy 207.645 76.835)
+			(xy 203.2 144.145) (xy 203.2 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3185,73 +2113,33 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 63.5) (xy 113.665 63.5)
+			(xy 72.39 72.39) (xy 72.39 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "30bbd89f-52be-4b13-87a6-95b1b470ab31")
+		(uuid "33762fa2-d020-4806-9ae2-4d9cb4e36e23")
 	)
 	(wire
 		(pts
-			(xy 149.86 69.215) (xy 149.86 78.74)
+			(xy 247.65 113.03) (xy 246.38 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "340af40a-765c-4535-a5a4-dd93cb2dac8b")
+		(uuid "353a2492-e1a7-484d-ad0e-6b84292f0ea7")
 	)
 	(wire
 		(pts
-			(xy 139.065 160.02) (xy 139.065 162.56)
+			(xy 118.11 162.56) (xy 129.54 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3db5bfa6-1b03-4694-8b24-e3d5bbb76443")
-	)
-	(wire
-		(pts
-			(xy 146.685 64.135) (xy 149.86 64.135)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e1e1c9a-e004-4740-ad66-d8108daff6cc")
-	)
-	(wire
-		(pts
-			(xy 234.95 79.375) (xy 237.49 79.375)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e7b9e16-b876-41f2-acf1-0ac9838af72a")
-	)
-	(wire
-		(pts
-			(xy 59.055 179.07) (xy 59.055 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41a899ac-ec95-4519-be93-7f098aa0f9e0")
-	)
-	(wire
-		(pts
-			(xy 139.065 181.61) (xy 139.065 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42db8d8e-514c-41f6-acb4-5f01410c9617")
+		(uuid "37fd8143-c679-43e1-8677-1d42b6cb503a")
 	)
 	(wire
 		(pts
@@ -3265,7 +2153,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.105 160.02) (xy 205.105 154.305)
+			(xy 149.225 106.045) (xy 149.225 100.33)
 		)
 		(stroke
 			(width 0)
@@ -3275,47 +2163,37 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 41.275) (xy 250.825 41.275)
+			(xy 72.39 72.39) (xy 73.66 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "486cb878-818e-40e9-b6c3-84a262d98da3")
+		(uuid "4910e77b-3659-4f15-8f2d-e0f16bcba095")
 	)
 	(wire
 		(pts
-			(xy 245.11 36.195) (xy 243.84 36.195)
+			(xy 246.38 105.41) (xy 264.16 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4c3ae0dd-0f08-4b38-9a95-538fee3dd7a2")
+		(uuid "50c8fd94-0092-47d3-bab1-8f8b74d4353c")
 	)
 	(wire
 		(pts
-			(xy 234.315 122.555) (xy 234.315 124.46)
+			(xy 163.83 95.25) (xy 161.29 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "50b45c6d-f90a-4e32-b671-62925bd62b69")
+		(uuid "52e80805-bc02-4e1a-bc8f-5dd1c0da1e39")
 	)
 	(wire
 		(pts
-			(xy 118.11 78.74) (xy 118.11 83.185)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54ee15a2-f739-44f6-86bb-74d4084feb81")
-	)
-	(wire
-		(pts
-			(xy 250.825 41.275) (xy 250.825 39.37)
+			(xy 195.58 69.85) (xy 195.58 67.945)
 		)
 		(stroke
 			(width 0)
@@ -3325,17 +2203,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.685 69.215) (xy 149.86 69.215)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5728a447-9505-4f9c-848d-e1a949384fe8")
-	)
-	(wire
-		(pts
-			(xy 27.305 106.045) (xy 31.115 106.045)
+			(xy 41.91 72.39) (xy 45.72 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3345,7 +2213,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.825 106.045) (xy 259.715 106.045)
+			(xy 146.05 50.8) (xy 164.465 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3355,27 +2223,17 @@
 	)
 	(wire
 		(pts
-			(xy 80.645 84.455) (xy 80.645 92.71)
+			(xy 264.16 110.49) (xy 262.89 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "59a43bba-0570-498f-ac94-9ea86208926d")
+		(uuid "5e516125-1b9b-4949-8438-8a6902ac98e2")
 	)
 	(wire
 		(pts
-			(xy 198.755 108.585) (xy 216.535 108.585)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cf355d0-28a0-4e46-ba36-6910a029a195")
-	)
-	(wire
-		(pts
-			(xy 207.645 69.215) (xy 207.645 72.39)
+			(xy 203.2 140.97) (xy 203.2 144.145)
 		)
 		(stroke
 			(width 0)
@@ -3385,7 +2243,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 20.955) (xy 268.605 20.955)
+			(xy 207.645 40.005) (xy 228.6 40.005)
 		)
 		(stroke
 			(width 0)
@@ -3395,17 +2253,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 76.835) (xy 129.54 78.74)
+			(xy 142.24 171.45) (xy 146.05 171.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5f605028-df82-4806-8505-07f2493343e6")
+		(uuid "5f4e35db-00e0-4f6b-b294-5c00ff2a3286")
 	)
 	(wire
 		(pts
-			(xy 52.705 181.61) (xy 52.705 185.42)
+			(xy 50.165 81.28) (xy 50.165 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3415,7 +2273,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.985 76.835) (xy 268.605 76.835)
+			(xy 256.54 148.59) (xy 264.16 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3425,17 +2283,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.135 58.42) (xy 191.135 66.675)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62ee1c3d-fdee-44d4-a611-0f19adea7fe1")
-	)
-	(wire
-		(pts
-			(xy 250.19 68.58) (xy 254.635 68.58)
+			(xy 245.745 140.335) (xy 250.19 140.335)
 		)
 		(stroke
 			(width 0)
@@ -3445,7 +2293,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.075 72.39) (xy 219.075 79.375)
+			(xy 214.63 144.145) (xy 214.63 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3455,7 +2303,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.835 58.42) (xy 207.645 58.42)
+			(xy 199.39 130.175) (xy 203.2 130.175)
 		)
 		(stroke
 			(width 0)
@@ -3465,47 +2313,17 @@
 	)
 	(wire
 		(pts
-			(xy 78.105 79.375) (xy 87.63 79.375)
+			(xy 129.54 181.61) (xy 129.54 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "658e66c2-331d-4c2b-bf62-80010c08437b")
+		(uuid "667ef4ea-aeba-458c-81bf-36e9fd82cac0")
 	)
 	(wire
 		(pts
-			(xy 133.985 181.61) (xy 118.11 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "660aa4aa-c548-4495-97ee-a0a55e03a605")
-	)
-	(wire
-		(pts
-			(xy 133.985 176.53) (xy 133.985 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66b6f8d6-7528-423c-a633-2c5a2097bf46")
-	)
-	(wire
-		(pts
-			(xy 216.535 122.555) (xy 216.535 108.585)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67c4eb1f-042c-416c-82ab-d51ece1166ff")
-	)
-	(wire
-		(pts
-			(xy 250.825 41.275) (xy 258.445 41.275)
+			(xy 195.58 69.85) (xy 204.47 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3515,97 +2333,77 @@
 	)
 	(wire
 		(pts
-			(xy 233.045 106.045) (xy 250.825 106.045)
+			(xy 142.24 172.72) (xy 142.24 171.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "683cd1fb-304c-4a47-90af-6cb68cd74c3e")
+		(uuid "6c7bc1e4-0c6c-46e2-bde4-9261962e0a65")
 	)
 	(wire
 		(pts
-			(xy 87.63 90.805) (xy 87.63 100.33)
+			(xy 161.29 101.6) (xy 161.29 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a1854f2-ab6b-48d8-9f51-d4dc35b6ac09")
+		(uuid "6cbcc7cf-21f9-4c31-8666-ca850d7ef9f8")
 	)
 	(wire
 		(pts
-			(xy 167.005 66.675) (xy 180.975 66.675)
+			(xy 129.54 181.61) (xy 146.05 181.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d312ea6-ae33-418d-9276-abf52cca0224")
+		(uuid "6d5c7838-fe8e-4bb1-b7a2-0f5449595a76")
 	)
 	(wire
 		(pts
-			(xy 198.755 106.68) (xy 198.755 108.585)
+			(xy 72.39 67.31) (xy 73.66 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6dee10bc-8bdc-40ed-b299-1c9c45ab0edf")
+		(uuid "71a92799-db3f-42b4-aa4e-cb9d8c9d2a0c")
 	)
 	(wire
 		(pts
-			(xy 245.11 29.845) (xy 245.11 36.195)
+			(xy 125.73 50.8) (xy 134.62 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ee5f8f1-49f7-48ca-9f64-dd9b8823b8f8")
+		(uuid "73828d0d-0a5e-4118-a8d7-366d36f11cfd")
 	)
 	(wire
 		(pts
-			(xy 149.86 64.135) (xy 151.765 64.135)
+			(xy 264.16 105.41) (xy 264.16 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f2cde4f-e7d5-4b36-b422-e68241321670")
+		(uuid "7479220b-bdad-444e-8b7d-d9022580b4dd")
 	)
 	(wire
 		(pts
-			(xy 98.425 90.805) (xy 98.425 97.155)
+			(xy 129.54 69.85) (xy 134.62 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "744fb71e-51e7-4a51-8481-250d1b4b95de")
+		(uuid "7980134e-49c6-4acc-9d22-9d0c6328edce")
 	)
 	(wire
 		(pts
-			(xy 60.325 103.505) (xy 60.325 104.775)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7815f2ab-867e-40c1-9b2a-d5c7dcebd2c8")
-	)
-	(wire
-		(pts
-			(xy 129.54 55.245) (xy 129.54 52.705)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b5dd2c2-3fda-483d-a559-7cd9b4a87d6f")
-	)
-	(wire
-		(pts
-			(xy 242.57 68.58) (xy 234.95 68.58)
+			(xy 238.125 140.335) (xy 230.505 140.335)
 		)
 		(stroke
 			(width 0)
@@ -3615,47 +2413,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 66.675) (xy 131.445 66.675)
+			(xy 129.54 88.9) (xy 129.54 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7cd6f293-54a1-4ed3-aae6-fb891f912395")
+		(uuid "7e2d009f-50b4-4345-b307-2053dd86b50a")
 	)
 	(wire
 		(pts
-			(xy 59.055 181.61) (xy 52.705 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e2a2698-a5e8-42c1-a006-cfe341bca21b")
-	)
-	(wire
-		(pts
-			(xy 59.055 160.655) (xy 52.705 160.655)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eaede4b-7b24-4576-9f04-021975e68dc5")
-	)
-	(wire
-		(pts
-			(xy 118.11 99.695) (xy 118.11 97.155)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f5b6a2f-a13c-4695-92ad-9d697154bafc")
-	)
-	(wire
-		(pts
-			(xy 250.825 20.955) (xy 260.35 20.955)
+			(xy 195.58 40.005) (xy 205.105 40.005)
 		)
 		(stroke
 			(width 0)
@@ -3675,43 +2443,23 @@
 	)
 	(wire
 		(pts
-			(xy 55.245 113.665) (xy 36.195 113.665)
+			(xy 129.54 97.79) (xy 132.08 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "80fbfb69-1c6a-46a9-893f-9eab1e315829")
+		(uuid "82366137-b334-4da2-8f80-dae68b9e2b90")
 	)
 	(wire
 		(pts
-			(xy 197.485 72.39) (xy 207.645 72.39)
+			(xy 193.04 144.145) (xy 203.2 144.145)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "836a1636-c571-4cfe-aac7-b668e9281e4c")
-	)
-	(wire
-		(pts
-			(xy 87.63 79.375) (xy 98.425 79.375)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "843dbfc5-11b8-4ab8-8574-a3afee9be8dd")
-	)
-	(wire
-		(pts
-			(xy 164.465 46.99) (xy 169.545 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87660da4-12e3-44db-89ae-f3b39b4f306d")
 	)
 	(wire
 		(pts
@@ -3725,117 +2473,17 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 122.555) (xy 234.315 122.555)
+			(xy 100.33 67.31) (xy 105.41 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88633453-96f2-4bf5-a510-4739027a8c66")
+		(uuid "8b5dcb87-e883-4a34-885a-a1a2faadfcc7")
 	)
 	(wire
 		(pts
-			(xy 139.065 162.56) (xy 133.985 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c221d5f-cab3-416f-b438-9aa03b227fb4")
-	)
-	(wire
-		(pts
-			(xy 243.205 122.555) (xy 243.205 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c827818-3903-48e5-a158-f8727990e0e3")
-	)
-	(wire
-		(pts
-			(xy 110.49 97.155) (xy 118.11 97.155)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8eef8f6a-853d-44e3-9175-90f910e8a9d4")
-	)
-	(wire
-		(pts
-			(xy 125.73 52.705) (xy 129.54 52.705)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fea90fe-495e-47b3-b6c4-67565f840046")
-	)
-	(wire
-		(pts
-			(xy 252.73 81.915) (xy 255.27 81.915)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "905f2f9f-d0f2-4672-9c6f-b2ba1eb110eb")
-	)
-	(wire
-		(pts
-			(xy 98.425 83.185) (xy 98.425 79.375)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "907e192c-434e-4ed5-b6ba-0b2d5c78da77")
-	)
-	(wire
-		(pts
-			(xy 129.54 66.675) (xy 129.54 69.215)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "920a0033-0833-4cd0-b2ff-6e6d1684a5cb")
-	)
-	(wire
-		(pts
-			(xy 169.545 46.99) (xy 169.545 61.595)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9345c7eb-065d-4dd2-b27d-bbb9e1ddfdfc")
-	)
-	(wire
-		(pts
-			(xy 133.985 162.56) (xy 133.985 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "942ce47c-87e6-4964-88e6-d3287c3de252")
-	)
-	(wire
-		(pts
-			(xy 233.045 111.125) (xy 234.315 111.125)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96499929-7555-481a-9193-ef3a12e57be4")
-	)
-	(wire
-		(pts
-			(xy 262.255 106.045) (xy 267.97 106.045)
+			(xy 167.005 50.8) (xy 172.72 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3845,127 +2493,47 @@
 	)
 	(wire
 		(pts
-			(xy 191.135 58.42) (xy 201.295 58.42)
+			(xy 168.91 95.25) (xy 163.83 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9790df29-756b-4abd-862d-42ce675f7dbd")
+		(uuid "97fdc06c-3fa4-4037-991d-bbe3d324570d")
 	)
 	(wire
 		(pts
-			(xy 60.325 102.235) (xy 60.325 103.505)
+			(xy 161.29 92.71) (xy 161.29 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98e8bbde-8310-4f5f-817e-4ffef2aebb8a")
+		(uuid "9a8f5dcb-6a9f-4787-ad4c-02afc090cfc3")
 	)
 	(wire
 		(pts
-			(xy 147.32 162.56) (xy 152.4 162.56)
+			(xy 142.24 50.8) (xy 146.05 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a60ca5b-8f8b-4638-98b0-e494ff01adaa")
+		(uuid "a21c5110-b278-4c67-b665-92b21e80344b")
 	)
 	(wire
 		(pts
-			(xy 69.215 104.775) (xy 69.215 103.505)
+			(xy 62.23 57.15) (xy 62.23 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9c37643b-ff26-4f13-845b-2fb68ec138cb")
+		(uuid "a554f7b4-526d-4370-8205-bfc8180617f1")
 	)
 	(wire
 		(pts
-			(xy 83.82 50.8) (xy 98.425 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c45a090-e7f1-4b62-aa41-4332f0953703")
-	)
-	(wire
-		(pts
-			(xy 191.77 38.735) (xy 191.77 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d4daf64-ce42-4935-8fa6-563a9553b16f")
-	)
-	(wire
-		(pts
-			(xy 149.86 46.99) (xy 149.86 64.135)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ed5011d-b422-44f5-9d7f-4080a86bacad")
-	)
-	(wire
-		(pts
-			(xy 36.195 106.045) (xy 38.1 106.045)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f4002d9-99d2-4fa3-ad2b-8bee115db4c8")
-	)
-	(wire
-		(pts
-			(xy 78.105 50.8) (xy 83.82 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1e70f46-27bc-4c65-a348-09d6bb1bcb28")
-	)
-	(wire
-		(pts
-			(xy 226.06 38.735) (xy 228.6 38.735)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3911384-1a76-4c8c-992c-b8477e65c7e5")
-	)
-	(wire
-		(pts
-			(xy 52.705 175.895) (xy 52.705 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4e73d66-bac8-43f5-969d-4ba34d58987c")
-	)
-	(wire
-		(pts
-			(xy 149.86 78.74) (xy 149.86 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac9098b4-f1fb-40ad-a788-2eda62af4664")
-	)
-	(wire
-		(pts
-			(xy 210.185 79.375) (xy 219.075 79.375)
+			(xy 205.74 151.13) (xy 214.63 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3975,7 +2543,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.105 154.305) (xy 203.2 154.305)
+			(xy 149.225 100.33) (xy 147.32 100.33)
 		)
 		(stroke
 			(width 0)
@@ -3985,7 +2553,7 @@
 	)
 	(wire
 		(pts
-			(xy 254.635 76.835) (xy 258.445 76.835)
+			(xy 250.19 148.59) (xy 254 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3995,77 +2563,37 @@
 	)
 	(wire
 		(pts
-			(xy 169.545 46.99) (xy 180.975 46.99)
+			(xy 125.73 64.77) (xy 125.73 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1b4c084-2831-40aa-80e3-6bc609d1df92")
+		(uuid "b49670c5-720e-4162-a2cb-a4de67b934d5")
 	)
 	(wire
 		(pts
-			(xy 234.315 111.125) (xy 234.315 122.555)
+			(xy 121.92 64.77) (xy 125.73 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b2314d51-7808-4f48-90cb-8a466ca03b01")
+		(uuid "b7e7ab3e-8c60-4443-84eb-288a7aa9c4da")
 	)
 	(wire
 		(pts
-			(xy 60.325 92.71) (xy 60.325 94.615)
+			(xy 163.83 99.06) (xy 163.83 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b34475fa-e2cb-455c-91a4-7b92e6214aeb")
+		(uuid "b8d0bdf6-4ec0-4968-85bb-c7f36b21db59")
 	)
 	(wire
 		(pts
-			(xy 216.535 122.555) (xy 220.98 122.555)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b476582b-523a-4e8d-8a30-2ac6627700de")
-	)
-	(wire
-		(pts
-			(xy 216.535 108.585) (xy 217.805 108.585)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6821edd-f156-4caf-8b97-2fff85b42267")
-	)
-	(wire
-		(pts
-			(xy 252.73 76.835) (xy 254.635 76.835)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b81bf6c6-2bb0-4685-a90a-7f95ed7c006c")
-	)
-	(wire
-		(pts
-			(xy 191.135 66.675) (xy 191.135 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b827bd06-3fcc-4991-a379-aaf72269e5f4")
-	)
-	(wire
-		(pts
-			(xy 207.645 72.39) (xy 209.55 72.39)
+			(xy 203.2 144.145) (xy 205.105 144.145)
 		)
 		(stroke
 			(width 0)
@@ -4075,77 +2603,67 @@
 	)
 	(wire
 		(pts
-			(xy 139.065 162.56) (xy 144.78 162.56)
+			(xy 88.9 67.31) (xy 92.71 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bbe6792e-9d31-465a-9b3a-b3788e60c151")
+		(uuid "ba8a7e64-1a32-4d61-b7af-cd4222a77a7e")
 	)
 	(wire
 		(pts
-			(xy 33.655 106.045) (xy 36.195 106.045)
+			(xy 106.68 67.31) (xy 105.41 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "be442baa-74ff-4d32-bcb6-3ce72b6445c2")
+		(uuid "bb0db5a9-68e5-49a2-875a-60cd3c5dabd0")
 	)
 	(wire
 		(pts
-			(xy 139.065 181.61) (xy 151.765 181.61)
+			(xy 72.39 85.09) (xy 72.39 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bf078b30-7f68-47ba-933a-1d6b00285ecd")
+		(uuid "bffccc8c-aad6-4d2a-b2fc-b6f61c071fae")
 	)
 	(wire
 		(pts
-			(xy 191.135 98.425) (xy 191.135 108.585)
+			(xy 118.11 180.34) (xy 118.11 181.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c0d3f66a-2f15-47ab-8bb5-66e8146c70c8")
+		(uuid "c03f758f-9e8c-4fd8-8e21-6b5e53ec02d1")
 	)
 	(wire
 		(pts
-			(xy 60.325 92.71) (xy 60.325 81.915)
+			(xy 48.26 72.39) (xy 62.23 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c28decdb-c282-4c3f-82a1-49a0d2fdce33")
+		(uuid "c0bc606e-9472-40cf-a329-419918b3f865")
 	)
 	(wire
 		(pts
-			(xy 80.645 92.71) (xy 60.325 92.71)
+			(xy 118.11 161.29) (xy 118.11 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c28f0922-c008-4dff-9885-9b1e6901a672")
+		(uuid "c88cea54-7eec-4bf7-885a-866dabfd8089")
 	)
 	(wire
 		(pts
-			(xy 83.82 50.8) (xy 83.82 52.705)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c837317b-e842-457b-9ca6-8dba64523385")
-	)
-	(wire
-		(pts
-			(xy 250.825 30.48) (xy 250.825 31.75)
+			(xy 195.58 49.53) (xy 195.58 60.325)
 		)
 		(stroke
 			(width 0)
@@ -4155,17 +2673,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.135 108.585) (xy 198.755 108.585)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9d335f6-fb07-4928-a033-004f5852e3b0")
-	)
-	(wire
-		(pts
-			(xy 217.17 72.39) (xy 219.075 72.39)
+			(xy 212.725 144.145) (xy 214.63 144.145)
 		)
 		(stroke
 			(width 0)
@@ -4175,107 +2683,77 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 46.99) (xy 188.595 46.99)
+			(xy 72.39 72.39) (xy 62.23 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d26b488b-6c3e-4c7e-80b2-486ffaa88ea6")
+		(uuid "d3b5a2b4-ad43-40ff-b55f-8a2b3e74966e")
 	)
 	(wire
 		(pts
-			(xy 98.425 97.155) (xy 102.87 97.155)
+			(xy 105.41 67.31) (xy 105.41 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d35b7af3-a629-4556-b0fc-9415f6c178bb")
+		(uuid "d7a0ccfd-426d-4565-a274-95e310385166")
 	)
 	(wire
 		(pts
-			(xy 98.425 79.375) (xy 98.425 76.2)
+			(xy 62.23 46.99) (xy 62.23 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d93636ea-5bf1-4810-b76f-4af0a6a470c8")
+		(uuid "d83a6d56-24a9-4449-b89d-023c8d9ed254")
 	)
 	(wire
 		(pts
-			(xy 55.245 108.585) (xy 55.245 113.665)
+			(xy 230.505 151.13) (xy 232.41 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9b6a533-9b96-4b22-926f-2a4489f80bf9")
+		(uuid "d8bba7c7-bdac-4e21-8aee-f664f1ec619d")
 	)
 	(wire
 		(pts
-			(xy 156.845 46.99) (xy 149.86 46.99)
+			(xy 142.24 69.85) (xy 195.58 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "da6742f7-957a-47fb-bb6c-f9ae8e68a3dd")
+		(uuid "db66e1e0-baad-4627-95e1-b9b41a343bb0")
 	)
 	(wire
 		(pts
-			(xy 226.06 29.845) (xy 245.11 29.845)
+			(xy 146.05 50.8) (xy 146.05 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dcc03300-3582-43c8-be92-e305b1954eba")
+		(uuid "df615110-47ad-4736-88a5-ad9e6527933d")
 	)
 	(wire
 		(pts
-			(xy 118.11 97.155) (xy 118.11 90.805)
+			(xy 43.18 46.99) (xy 62.23 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ddab11fa-bdde-48d1-aeff-7295114625b5")
+		(uuid "e00e0ac6-cd1e-4d10-a59d-8c3e4e81b529")
 	)
 	(wire
 		(pts
-			(xy 139.065 162.56) (xy 139.065 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dee01ee6-88c3-4c61-9613-c665b81d6f8b")
-	)
-	(wire
-		(pts
-			(xy 234.315 122.555) (xy 243.205 122.555)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0b5a8d5-6e36-4d6d-a227-dc5a1127f977")
-	)
-	(wire
-		(pts
-			(xy 52.705 160.655) (xy 52.705 168.275)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2037eda-77ae-4ad9-93c3-b6e9292f3200")
-	)
-	(wire
-		(pts
-			(xy 197.485 71.755) (xy 197.485 72.39)
+			(xy 193.04 143.51) (xy 193.04 144.145)
 		)
 		(stroke
 			(width 0)
@@ -4295,77 +2773,27 @@
 	)
 	(wire
 		(pts
-			(xy 60.325 81.915) (xy 62.865 81.915)
+			(xy 129.54 69.85) (xy 129.54 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e85a91c1-bdda-4883-ad73-68d3e72c9656")
+		(uuid "ee700ded-fef9-48d5-a24f-f62417b228ef")
 	)
 	(wire
 		(pts
-			(xy 258.445 38.735) (xy 258.445 41.275)
+			(xy 118.11 181.61) (xy 118.11 184.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e89db5b3-e9e3-45ee-acc6-545f0eafc041")
+		(uuid "eee31eb0-d32c-4366-9a55-f18d71d11878")
 	)
 	(wire
 		(pts
-			(xy 133.985 162.56) (xy 118.11 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8fe3ece-9395-4ace-966f-7f1ae2a2118f")
-	)
-	(wire
-		(pts
-			(xy 118.11 78.74) (xy 129.54 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9d24a15-4fb9-42e1-b31f-7e93f4a16174")
-	)
-	(wire
-		(pts
-			(xy 59.055 160.655) (xy 59.055 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea36c124-0df5-4e09-881c-fe2fd20bf169")
-	)
-	(wire
-		(pts
-			(xy 226.06 29.845) (xy 226.06 38.735)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eacc6753-bfd7-49d9-9e3c-eddd7d77a5ef")
-	)
-	(wire
-		(pts
-			(xy 69.215 103.505) (xy 60.325 103.505)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed83770b-9c47-4620-ac12-b9e844b64c44")
-	)
-	(wire
-		(pts
-			(xy 41.91 181.61) (xy 52.705 181.61)
+			(xy 41.91 81.28) (xy 50.165 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4375,17 +2803,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 78.74) (xy 149.86 78.74)
+			(xy 62.23 72.39) (xy 62.23 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f055140f-103b-4ab7-b368-a0d2bdc71142")
+		(uuid "f08ad1d1-c8b9-4355-b31d-78021d0e5d37")
 	)
 	(wire
 		(pts
-			(xy 229.87 79.375) (xy 234.95 79.375)
+			(xy 225.425 151.13) (xy 230.505 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4395,57 +2823,37 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 151.765) (xy 186.055 151.765)
+			(xy 119.38 50.8) (xy 125.73 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0d658b3-52d0-427b-81df-b4c9f063fb12")
+		(uuid "f67ff03c-bb1b-49bc-9b67-612093b3dcd5")
 	)
 	(wire
 		(pts
-			(xy 36.195 113.665) (xy 36.195 116.205)
+			(xy 161.29 83.82) (xy 161.29 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f47cfdde-f733-435b-b91e-b4ae0cba5350")
+		(uuid "f7b6e740-9e5c-484e-8c13-438a918d0ba4")
 	)
 	(wire
 		(pts
-			(xy 52.705 160.655) (xy 41.91 160.655)
+			(xy 118.11 181.61) (xy 129.54 181.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f68f6948-5e84-4c1e-99b6-7dc76c80c563")
+		(uuid "f7d66e4e-18da-4483-bb4c-2fd3b2b53e24")
 	)
 	(wire
 		(pts
-			(xy 98.425 50.8) (xy 98.425 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6ca5f35-855e-4459-b7de-6ab63365509f")
-	)
-	(wire
-		(pts
-			(xy 129.54 62.865) (xy 129.54 66.675)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8441ea4-6a71-4a36-9cad-8ab263e146cd")
-	)
-	(wire
-		(pts
-			(xy 254.635 68.58) (xy 254.635 76.835)
+			(xy 250.19 140.335) (xy 250.19 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4455,7 +2863,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.055 160.02) (xy 205.105 160.02)
+			(xy 129.54 106.045) (xy 149.225 106.045)
 		)
 		(stroke
 			(width 0)
@@ -4465,27 +2873,37 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 77.47) (xy 87.63 79.375)
+			(xy 118.11 162.56) (xy 118.11 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa1ef297-8b3c-4ddd-a49e-4007f597d0bd")
+		(uuid "fa86bc1e-f89b-499b-a731-bf205fe80902")
 	)
 	(wire
 		(pts
-			(xy 169.545 61.595) (xy 167.005 61.595)
+			(xy 247.65 148.59) (xy 250.19 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fad0442a-3fa0-4ad3-9cab-67e578b78f43")
+		(uuid "fc76e43f-11cb-4646-8fb6-ca38b9519604")
+	)
+	(wire
+		(pts
+			(xy 146.05 46.99) (xy 146.05 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd2a06c8-cac1-4493-bcee-9f3daca269b6")
 	)
 	(text "Protección contra sobrecorriente"
 		(exclude_from_sim no)
-		(at 210.185 60.96 0)
+		(at 205.74 132.715 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4494,20 +2912,9 @@
 		)
 		(uuid "793e304d-2b39-4d57-92a8-f8be3ca67ba9")
 	)
-	(text "VFEED = VSETP - VDIF"
+	(text "Vset (0~3,3V)"
 		(exclude_from_sim no)
-		(at 148.59 36.195 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a61b6bc-58b9-4273-969c-c2931db54b2a")
-	)
-	(text "DAC (0~3,3V)"
-		(exclude_from_sim no)
-		(at 234.95 105.41 0)
+		(at 147.955 50.165 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4516,20 +2923,9 @@
 		)
 		(uuid "b4f95518-bd12-4be4-882a-9903f29ec05a")
 	)
-	(text "SUMADOR NO INVERSOR"
-		(exclude_from_sim no)
-		(at 212.725 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ba4f2aae-d79c-41d2-a6ff-3665cadcf023")
-	)
 	(text "K = 0,05"
 		(exclude_from_sim no)
-		(at 266.065 42.545 0)
+		(at 183.388 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4538,40 +2934,31 @@
 		)
 		(uuid "d88e2fd4-3343-490d-b6ed-cf32730ff3d6")
 	)
-	(text "G = 2,27"
+	(text "kVO (0~3,3V)"
 		(exclude_from_sim no)
-		(at 236.855 120.015 0)
+		(at 177.038 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "eaa12073-7ed7-412f-af9a-2421bdd1e4c7")
+		(uuid "d9770181-5f0c-414d-a3a1-bd55e3ad4e2b")
 	)
-	(label "VDIF"
-		(at 191.77 38.735 0)
+	(text "VO (0~150V)"
+		(exclude_from_sim no)
+		(at 215.646 38.735 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "51c21b81-0452-44dd-aee5-7dad8650f012")
-	)
-	(label "VSETP"
-		(at 175.26 66.675 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6b2e3b8f-27d1-47c2-bc7d-f839b0c35bf0")
+		(uuid "fb18cf3d-af47-48d7-84bb-f39eae825f06")
 	)
 	(hierarchical_label "VOUT"
 		(shape input)
-		(at 268.605 20.955 0)
+		(at 228.6 40.005 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4582,7 +2969,7 @@
 	)
 	(hierarchical_label "SETPOINT"
 		(shape input)
-		(at 267.97 106.045 0)
+		(at 172.72 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4591,20 +2978,20 @@
 		)
 		(uuid "23d1c682-e563-479f-8d86-65244d9bcd7a")
 	)
-	(hierarchical_label "VREF"
+	(hierarchical_label "VSS"
 		(shape input)
-		(at 72.39 50.8 180)
+		(at 146.05 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "580f3a14-c256-4cc9-85c4-f42bdfd030c2")
+		(uuid "5fee02e0-32e1-4bf6-81c0-3183332bb973")
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 151.765 181.61 0)
+		(at 146.05 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4613,20 +3000,9 @@
 		)
 		(uuid "7aeb4e65-c3e9-4dac-a71a-095cc6ad83c3")
 	)
-	(hierarchical_label "VAUX"
-		(shape input)
-		(at 41.91 160.655 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8babfb9f-1d84-47e0-8762-fde0b2e2dbcf")
-	)
 	(hierarchical_label "CONTROL"
 		(shape input)
-		(at 27.305 106.045 180)
+		(at 41.91 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4635,9 +3011,20 @@
 		)
 		(uuid "96ee439e-c989-4b44-adec-e55b0d74bb5a")
 	)
+	(hierarchical_label "VREF"
+		(shape input)
+		(at 43.18 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b88a726c-d18e-464b-81cf-2c98e8b246b2")
+	)
 	(hierarchical_label "VCC"
 		(shape input)
-		(at 152.4 162.56 0)
+		(at 146.05 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4648,7 +3035,7 @@
 	)
 	(hierarchical_label "ISENSE"
 		(shape input)
-		(at 268.605 76.835 0)
+		(at 264.16 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4659,7 +3046,7 @@
 	)
 	(hierarchical_label "GND_PWR"
 		(shape input)
-		(at 41.91 181.61 180)
+		(at 41.91 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4669,91 +3056,8 @@
 		(uuid "eec9b897-b080-49cc-a166-b58ad87c8de3")
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC550")
-		(at 120.65 52.705 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00e3fa65-fef3-437f-8b87-b99f74725567")
-		(property "Reference" "Q?"
-			(at 114.935 51.435 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BC550"
-			(at 114.935 53.975 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:TO-92_Inline_Wide"
-			(at 115.57 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
-			(at 120.65 52.705 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 52.705 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "10c4526c-1034-4339-a781-742d7308fb30")
-		)
-		(pin "3"
-			(uuid "ea246a3d-9e2f-406c-80e8-6aad9b2363f2")
-		)
-		(pin "1"
-			(uuid "278cfb9e-4b96-4a49-9712-b1c6686c866a")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "Q?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Reference_Voltage:TL431LP")
-		(at 207.645 79.375 270)
+		(at 203.2 151.13 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4763,7 +3067,7 @@
 		(fields_autoplaced yes)
 		(uuid "02de46ce-7c00-4f4b-a0de-9817dfd137b1")
 		(property "Reference" "U?"
-			(at 205.74 78.105 90)
+			(at 201.295 149.86 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4772,7 +3076,7 @@
 			)
 		)
 		(property "Value" "TL431LP"
-			(at 205.74 80.645 90)
+			(at 201.295 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4781,7 +3085,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:TO-92_Inline_Wide"
-			(at 203.835 79.375 0)
+			(at 199.39 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4791,7 +3095,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl431.pdf"
-			(at 207.645 79.375 0)
+			(at 203.2 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4801,7 +3105,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 207.645 79.375 0)
+			(at 203.2 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4835,7 +3139,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 31.115 100.965 90)
+		(at 45.72 67.31 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4844,7 +3148,7 @@
 		(dnp no)
 		(uuid "0476a33a-1d64-4435-a601-1252c57f072e")
 		(property "Reference" "JP6"
-			(at 30.48 98.425 90)
+			(at 45.085 64.77 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4853,7 +3157,7 @@
 			)
 		)
 		(property "Value" "CTRL"
-			(at 30.48 95.885 90)
+			(at 45.085 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4862,7 +3166,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 31.115 100.965 0)
+			(at 45.72 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4871,7 +3175,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 31.115 100.965 0)
+			(at 45.72 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4880,7 +3184,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 31.115 100.965 0)
+			(at 45.72 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4904,344 +3208,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 113.665 68.58 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07fbc6c6-6c6d-4c7d-acf5-03404106443f")
-		(property "Reference" "#PWR017"
-			(at 120.015 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 117.475 68.58 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.665 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.665 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 113.665 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b26abea7-6e8a-4008-881e-53ea1d85c42d")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 118.11 86.995 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09e336e0-1cab-4dc1-8e37-3936cfb17709")
-		(property "Reference" "RFB?"
-			(at 120.65 85.725 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "33k"
-			(at 120.65 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 116.332 86.995 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 118.11 86.995 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 86.995 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1135fd48-11e6-47aa-a6a9-434d5cf490d1")
-		)
-		(pin "2"
-			(uuid "b1b05f84-2b44-4854-9422-499fc726d6b7")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "RFB?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "RFB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM324")
-		(at 136.525 172.72 0)
-		(mirror y)
-		(unit 5)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "12733552-789e-4001-b388-f9b5297f1b7d")
-		(property "Reference" "U?"
-			(at 144.145 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM324"
-			(at 144.145 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-14_W7.62mm_LongPads"
-			(at 137.795 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
-			(at 135.255 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 136.525 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "1056093c-d255-4f65-828f-666c1ee04945")
-		)
-		(pin "10"
-			(uuid "fa7ea160-08f6-4de6-b00f-56ba28739cc4")
-		)
-		(pin "2"
-			(uuid "188518f7-b630-4e75-9aee-082ac7e0d2ab")
-		)
-		(pin "5"
-			(uuid "95862aa4-39cf-4d18-bade-7a12a31484dc")
-		)
-		(pin "7"
-			(uuid "f5f0b9fd-a350-4b4b-bcc7-ca486dd55a99")
-		)
-		(pin "14"
-			(uuid "6a299fe8-24e7-4551-956b-26571a05cec4")
-		)
-		(pin "4"
-			(uuid "47f74423-2611-41d4-b68d-c8c3bd543cc8")
-		)
-		(pin "12"
-			(uuid "50f1b905-5ea1-4e4a-9006-3e94d05b2628")
-		)
-		(pin "9"
-			(uuid "61ac97c0-9ca5-445d-8e2a-cf5f0deaa47b")
-		)
-		(pin "3"
-			(uuid "46bbd554-32c5-4e65-aea7-95070a971a1d")
-		)
-		(pin "13"
-			(uuid "73a6d430-900d-4941-9815-27e8e67c99c8")
-		)
-		(pin "8"
-			(uuid "9796efae-2a42-4f86-9ef6-f6e048cadd86")
-		)
-		(pin "1"
-			(uuid "8e396b03-48e0-491c-a838-380ade6b3029")
-		)
-		(pin "11"
-			(uuid "fdf9f748-dca6-47ca-a243-c6eb2257cbc8")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 5)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U7")
-					(unit 5)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 52.705 172.085 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "13c47938-3972-4a83-98eb-1bb337ef1aa3")
-		(property "Reference" "C?"
-			(at 48.895 170.815 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 48.895 173.355 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
-			(at 51.7398 175.895 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 52.705 172.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 52.705 172.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dddb3b0f-51c1-4952-b6b0-31dd36166080")
-		)
-		(pin "2"
-			(uuid "26515f1b-8d88-4a7e-97c6-88cad749ef39")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "C?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VDDA")
-		(at 139.065 160.02 0)
+		(at 118.11 161.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5250,7 +3218,7 @@
 		(fields_autoplaced yes)
 		(uuid "16162c82-b300-48d4-8963-c67d8e8b7f36")
 		(property "Reference" "#PWR08"
-			(at 139.065 163.83 0)
+			(at 118.11 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5259,7 +3227,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 139.065 154.94 0)
+			(at 118.11 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5267,7 +3235,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.065 160.02 0)
+			(at 118.11 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5276,7 +3244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.065 160.02 0)
+			(at 118.11 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5285,7 +3253,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.065 160.02 0)
+			(at 118.11 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5312,92 +3280,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 133.985 172.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "166bd159-f639-42ed-8f3a-d4461d7a435b")
-		(property "Reference" "C?"
-			(at 130.81 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 130.81 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
-			(at 134.9502 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 133.985 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 133.985 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e91207a6-04fb-44a8-bde6-eed07b294501")
-		)
-		(pin "2"
-			(uuid "036590bd-a40c-4855-bb46-61561e1fb9fc")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "C?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "C41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 191.135 94.615 0)
+		(lib_id "Reference_Voltage:TL431LP")
+		(at 161.29 99.06 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "168d8971-0cdd-4350-8786-a79dfb222059")
-		(property "Reference" "R?"
-			(at 189.23 93.345 0)
+		(fields_autoplaced yes)
+		(uuid "2c2c275f-591d-4b4a-9e09-b2b05e9c68fe")
+		(property "Reference" "U7"
+			(at 159.385 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5405,8 +3299,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4k7"
-			(at 189.23 95.885 0)
+		(property "Value" "TL431LP"
+			(at 159.385 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5414,102 +3308,28 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 189.357 94.615 90)
+		(property "Footprint" "HalfBridge-v1:TO-92_Inline_Wide"
+			(at 157.48 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 191.135 94.615 0)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+			(at 161.29 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 191.135 94.615 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "d485f550-36b0-4d0d-bf4f-fdad7b22874e")
-		)
-		(pin "1"
-			(uuid "bedb1771-b2f0-4aee-80e9-f3f3aec20c47")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 149.86 45.085 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "184c1320-11c7-4f4e-bc89-5b452c740cca")
-		(property "Reference" "TP35"
-			(at 152.4 40.513 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VFB1"
-			(at 152.4 43.053 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 154.94 45.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 154.94 45.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(italic yes)
 				)
 				(hide yes)
 			)
 		)
 		(property "Description" ""
-			(at 149.86 45.085 0)
+			(at 161.29 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5518,290 +3338,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "78b5b29c-8a9c-4619-8b3d-2da5fef6f14d")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "TP35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 184.785 46.99 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1c81c562-9b8c-45c4-8d12-fb0025524dad")
-		(property "Reference" "R?"
-			(at 184.785 40.64 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 184.785 43.18 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 184.785 48.768 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 184.785 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 184.785 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5cb0e68d-2c46-4d74-a090-123cddd78921")
-		)
-		(pin "2"
-			(uuid "fe1d826a-9fa1-4950-8958-475114973aa3")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 234.315 128.27 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e714103-e99a-4494-adc6-8d0f7b733df3")
-		(property "Reference" "R?"
-			(at 236.22 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 236.22 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 232.537 128.27 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 234.315 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 234.315 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0b8c188d-6e4e-4d59-959e-ac56c6b06f09")
-		)
-		(pin "1"
-			(uuid "b9b5690f-ddab-46b3-83b7-f1edffb2b4f7")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 120.65 172.085 0)
-		(unit 3)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "22ca81eb-f6c0-46e8-9cea-7662a28a7b8e")
-		(property "Reference" "U?"
-			(at 119.38 170.815 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LM358"
-			(at 119.38 173.355 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 120.65 172.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
-			(at 120.65 172.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 172.085 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b7828ab6-f416-4176-a7dc-be21823b6d85")
-		)
-		(pin "7"
-			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a0")
+			(uuid "085fd00b-2adf-42c3-a1f9-e2f3fa9aec77")
 		)
 		(pin "3"
-			(uuid "7fa4d1fd-3805-4a2e-ab7b-a8d3e71f1dfb")
-		)
-		(pin "5"
-			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe60416e")
-		)
-		(pin "4"
-			(uuid "c1c42eec-f621-470e-ba54-75c0fcc054c3")
-		)
-		(pin "6"
-			(uuid "4f877c0f-7607-406c-9fbc-208b693624cf")
+			(uuid "34ae4f6e-06e0-4b9a-ae33-40d7f36b4d30")
 		)
 		(pin "2"
-			(uuid "9b924e71-9850-4d25-ba0a-b4dcfd41cbdc")
-		)
-		(pin "8"
-			(uuid "eb83e6b1-eddf-479a-9fa9-69cf82848591")
+			(uuid "4b6d91e4-d5fc-4005-bbe1-22ce8dc87c8a")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 3)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U4")
-					(unit 3)
+					(reference "U7")
+					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 60.325 108.585 0)
+		(lib_id "power:GND")
+		(at 168.91 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2dcdbea6-5139-483d-ac91-9c5b0c0b2bc2")
-		(property "Reference" "R?"
-			(at 62.23 107.315 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 62.23 109.855 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 58.547 108.585 90)
+		(uuid "2d166bc2-cd1c-46ca-bde7-1bc8fb21616a")
+		(property "Reference" "#PWR19"
+			(at 168.91 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5809,8 +3374,25 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 60.325 108.585 0)
+		(property "Value" "GND"
+			(at 168.91 108.585 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5819,7 +3401,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.325 108.585 0)
+			(at 168.91 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5827,22 +3409,13 @@
 				(hide yes)
 			)
 		)
-		(pin "2"
-			(uuid "d87b304e-3339-4d74-9b79-ec966ffc4718")
-		)
 		(pin "1"
-			(uuid "513b691f-7bc2-49ec-a996-d4143baa0bca")
+			(uuid "8554550c-a28d-40de-9251-d64ab8da4edb")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R30")
+					(reference "#PWR19")
 					(unit 1)
 				)
 			)
@@ -5850,81 +3423,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 184.785 66.675 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32a9b19d-7cf3-4ae4-8efb-1a88175d5e8a")
-		(property "Reference" "R?"
-			(at 184.785 60.96 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470"
-			(at 184.785 63.5 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 184.785 68.453 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 184.785 66.675 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 184.785 66.675 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "991734bf-f8d6-43ae-abe7-8568bf837fca")
-		)
-		(pin "1"
-			(uuid "47b6d12a-9110-46ec-aa0c-35071d9bcb61")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 250.825 26.67 0)
+		(at 195.58 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5932,7 +3431,7 @@
 		(dnp no)
 		(uuid "3970c33e-cfbe-4469-aa0b-73dc5e3f8914")
 		(property "Reference" "R?"
-			(at 252.73 25.4 0)
+			(at 197.485 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5941,7 +3440,7 @@
 			)
 		)
 		(property "Value" "150k"
-			(at 252.73 27.94 0)
+			(at 197.485 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5950,7 +3449,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 249.047 26.67 90)
+			(at 193.802 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5959,7 +3458,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 250.825 26.67 0)
+			(at 195.58 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5968,7 +3467,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.825 26.67 0)
+			(at 195.58 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5977,7 +3476,7 @@
 			)
 		)
 		(property "Potencia" "1W"
-			(at 250.825 26.67 90)
+			(at 195.58 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6007,32 +3506,33 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 213.36 72.39 90)
-		(mirror x)
+		(at 168.91 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "446957e3-b22a-4863-9e1e-cf8e4043a277")
-		(property "Reference" "C?"
-			(at 213.36 65.405 90)
+		(uuid "40d43b6d-f5ae-4432-930e-28d7c740ca7c")
+		(property "Reference" "C37"
+			(at 172.72 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "100n"
-			(at 213.36 67.945 90)
+			(at 172.72 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
-			(at 217.17 73.3552 0)
+			(at 169.8752 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6041,7 +3541,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 213.36 72.39 0)
+			(at 168.91 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6050,7 +3550,75 @@
 			)
 		)
 		(property "Description" ""
-			(at 213.36 72.39 0)
+			(at 168.91 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a75fbcf1-b674-4fa0-a656-12b805b49b51")
+		)
+		(pin "2"
+			(uuid "687cbe04-96b1-4f88-82d7-69140ef7b998")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 208.915 144.145 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "446957e3-b22a-4863-9e1e-cf8e4043a277")
+		(property "Reference" "C?"
+			(at 208.915 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 208.915 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+			(at 212.725 145.1102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 208.915 144.145 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 208.915 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6080,111 +3648,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator_Analog:IL300")
-		(at 106.045 71.12 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "47b24b55-5ed8-4e69-ba3a-235d898b0e00")
-		(property "Reference" "U?"
-			(at 106.045 57.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "IL300"
-			(at 106.045 60.325 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 113.665 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/83622/il300.pdf"
-			(at 111.125 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 106.045 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "000be54c-7571-4ab5-a8eb-75851c49b91f")
-		)
-		(pin "1"
-			(uuid "1d170979-f96a-4b5c-a768-5edf7f6e4c06")
-		)
-		(pin "3"
-			(uuid "62572eab-a6bd-430e-a61c-258416f69df5")
-		)
-		(pin "4"
-			(uuid "5182fc1a-323d-4dd3-af7a-36a3a5db1844")
-		)
-		(pin "5"
-			(uuid "22ed13bf-23e7-4a82-b7cc-a4d5e6a7fb2e")
-		)
-		(pin "6"
-			(uuid "da51be0b-954f-4a44-9793-8662fba5ba6e")
-		)
-		(pin "7"
-			(uuid "78bfdc12-32fe-4a33-930f-a4a3151a0042")
-		)
-		(pin "8"
-			(uuid "67f9b2ea-e19e-4840-b618-e229a1d220cd")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Amplifier_Operational:LM358")
-		(at 70.485 81.915 0)
-		(mirror y)
+		(at 240.03 151.13 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4ca22213-2916-4891-8f02-8661b765191a")
-		(property "Reference" "U?"
-			(at 70.485 71.755 0)
+		(uuid "47631298-4e3d-4922-9c84-5a1c021aad9d")
+		(property "Reference" "U6"
+			(at 240.03 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6192,7 +3665,7 @@
 			)
 		)
 		(property "Value" "LM358"
-			(at 70.485 74.295 0)
+			(at 240.03 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6200,7 +3673,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 70.485 81.915 0)
+			(at 240.03 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6209,7 +3682,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
-			(at 70.485 81.915 0)
+			(at 240.03 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6218,7 +3691,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 70.485 81.915 0)
+			(at 240.03 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6227,36 +3700,30 @@
 			)
 		)
 		(pin "1"
-			(uuid "5d66ef29-12fb-495d-ad83-164071f15801")
+			(uuid "ca8df247-6f68-413f-92bd-b80d8caaf2db")
 		)
 		(pin "7"
-			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a1")
+			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a3")
 		)
 		(pin "3"
-			(uuid "f51ca78e-d3fa-46ba-b61d-ee2d7c649c82")
+			(uuid "3c82581f-3a4e-489f-aadf-36cfa8bc437b")
 		)
 		(pin "5"
-			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe60416f")
+			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe604171")
 		)
 		(pin "4"
-			(uuid "e70a20e7-d9fe-4480-97c8-dfde8609533e")
+			(uuid "e70a20e7-d9fe-4480-97c8-dfde8609533f")
 		)
 		(pin "6"
-			(uuid "4f877c0f-7607-406c-9fbc-208b693624d0")
+			(uuid "4f877c0f-7607-406c-9fbc-208b693624d2")
 		)
 		(pin "2"
-			(uuid "9d5e0f5b-8057-4a17-a7c6-21b30c13520a")
+			(uuid "1f01e70b-a201-42a6-b8e0-203fc68f5fbb")
 		)
 		(pin "8"
-			(uuid "575ec607-537c-4075-a560-c2605fc04843")
+			(uuid "575ec607-537c-4075-a560-c2605fc04844")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
 					(reference "U6")
@@ -6266,127 +3733,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 45.72 106.045 0)
-		(mirror y)
-		(unit 2)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "52072c63-c719-4084-bf62-764e0be5aa2f")
-		(property "Reference" "U?"
-			(at 45.72 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM358"
-			(at 45.72 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 45.72 106.045 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
-			(at 45.72 106.045 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 106.045 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b7828ab6-f416-4176-a7dc-be21823b6d84")
-		)
-		(pin "7"
-			(uuid "855e3ab2-b81f-4a49-8c8e-45e650a4621e")
-		)
-		(pin "3"
-			(uuid "7fa4d1fd-3805-4a2e-ab7b-a8d3e71f1dfa")
-		)
-		(pin "5"
-			(uuid "e8f712e2-1473-4504-b7dc-31ae3ce51f10")
-		)
-		(pin "4"
-			(uuid "e70a20e7-d9fe-4480-97c8-dfde8609533c")
-		)
-		(pin "6"
-			(uuid "cddc9e02-9778-4ac8-b401-9b7c3fd97504")
-		)
-		(pin "2"
-			(uuid "9b924e71-9850-4d25-ba0a-b4dcfd41cbdb")
-		)
-		(pin "8"
-			(uuid "575ec607-537c-4075-a560-c2605fc04841")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 2)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U6")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 149.86 80.01 180)
+		(lib_id "power:GND")
+		(at 142.24 172.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "537dd3ea-e862-4cfd-9a32-0e9b93a7c3c7")
-		(property "Reference" "TP36"
-			(at 152.4 82.042 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "RFB1"
-			(at 152.4 84.582 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 144.78 80.01 0)
+		(uuid "4fb6c200-3b69-4f43-b3b0-513c93de714a")
+		(property "Reference" "#PWR43"
+			(at 142.24 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6394,8 +3751,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 144.78 80.01 0)
+		(property "Value" "GND"
+			(at 142.24 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6403,64 +3768,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 149.86 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a9ed5f23-77f1-48f8-895b-fa3b8d42c718")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "TP36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM324")
-		(at 139.065 66.675 0)
-		(mirror y)
-		(unit 3)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "57b9c50e-dd85-417c-b3c7-428e737f1ba3")
-		(property "Reference" "U?"
-			(at 139.065 56.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM324"
-			(at 139.065 59.055 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-14_W7.62mm_LongPads"
-			(at 140.335 64.135 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
-			(at 137.795 61.595 0)
+		(property "Datasheet" ""
+			(at 142.24 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6469,119 +3778,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.065 66.675 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "1056093c-d255-4f65-828f-666c1ee04944")
-		)
-		(pin "10"
-			(uuid "127a1938-a0f6-4fe0-8165-88965265c488")
-		)
-		(pin "2"
-			(uuid "188518f7-b630-4e75-9aee-082ac7e0d2a9")
-		)
-		(pin "5"
-			(uuid "95862aa4-39cf-4d18-bade-7a12a31484db")
-		)
-		(pin "7"
-			(uuid "f5f0b9fd-a350-4b4b-bcc7-ca486dd55a98")
-		)
-		(pin "14"
-			(uuid "13ca0898-926b-4e35-8757-1a604283670e")
-		)
-		(pin "4"
-			(uuid "e8d6e595-0f6c-4fb6-a4af-df3a5a526b99")
-		)
-		(pin "12"
-			(uuid "26432e2e-3c9a-4404-9b75-ccdc1963b606")
-		)
-		(pin "9"
-			(uuid "4f4f407d-85d8-443f-a850-60e6e14b5a6a")
-		)
-		(pin "3"
-			(uuid "46bbd554-32c5-4e65-aea7-95070a971a1b")
-		)
-		(pin "13"
-			(uuid "ac1ad3b7-a235-4008-9383-f23957f2345d")
-		)
-		(pin "8"
-			(uuid "cfbcd9c5-5c75-4124-9231-f586fe834fea")
-		)
-		(pin "1"
-			(uuid "8e396b03-48e0-491c-a838-380ade6b3027")
-		)
-		(pin "11"
-			(uuid "06ac37d6-591b-46d5-ab6b-67c2b9eebe95")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 3)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U7")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 87.63 86.995 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5a20cd6e-82fa-425d-8cc8-73354f1f1cc4")
-		(property "Reference" "C?"
-			(at 90.805 85.725 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 90.805 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
-			(at 88.5952 90.805 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 87.63 86.995 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 87.63 86.995 0)
+			(at 142.24 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6590,21 +3787,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e950396b-62ae-4e7d-8cd9-32f0d5b5f7d8")
-		)
-		(pin "2"
-			(uuid "5b5fbe82-c8f2-4bc5-8bfe-ea2a5c8b0718")
+			(uuid "7f94e34b-0b44-4d20-80ac-5196fa2f3444")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "C?")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "C37")
+					(reference "#PWR43")
 					(unit 1)
 				)
 			)
@@ -6612,24 +3800,25 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 224.79 122.555 90)
+		(at 138.43 69.85 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5a3c2359-991c-4839-a507-5a2bd0c2873c")
-		(property "Reference" "R?"
-			(at 224.79 128.905 90)
+		(fields_autoplaced yes)
+		(uuid "527b7ea0-7f9d-4d5b-8594-26ab0ed36881")
+		(property "Reference" "R25"
+			(at 138.43 63.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "12k"
-			(at 224.79 126.365 90)
+		(property "Value" "10k"
+			(at 138.43 66.04 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6637,7 +3826,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 224.79 120.777 90)
+			(at 138.43 68.072 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6646,7 +3835,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 224.79 122.555 0)
+			(at 138.43 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6655,7 +3844,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 224.79 122.555 0)
+			(at 138.43 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6663,22 +3852,16 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "a0bdba62-5930-4310-9882-06ca9b029c00")
-		)
 		(pin "2"
-			(uuid "97c46a13-14df-4961-a26d-854ae7344c0e")
+			(uuid "ee8c4e64-a2b1-4774-b1ff-ca9a1f16b6e3")
+		)
+		(pin "1"
+			(uuid "d3e80db7-fe7d-4ecc-896b-27967e6fe1a3")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R26")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -6686,7 +3869,78 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 246.38 68.58 90)
+		(at 72.39 80.01 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59421fd8-d7ab-4714-a3c1-9e9488bb7c25")
+		(property "Reference" "R8"
+			(at 70.5629 78.7399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k5"
+			(at 70.5629 81.2799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 70.612 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 72.39 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.39 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "078fbf5a-74a6-430e-9924-7f2c2610467a")
+		)
+		(pin "1"
+			(uuid "77316b3a-606c-4334-afcc-e55b7a201b17")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 241.935 140.335 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6695,7 +3949,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a6dc330-5184-46d2-848c-bb84a430eb12")
 		(property "Reference" "R?"
-			(at 246.38 62.23 90)
+			(at 241.935 133.985 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6703,7 +3957,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 246.38 64.77 90)
+			(at 241.935 136.525 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6711,7 +3965,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 246.38 70.358 90)
+			(at 241.935 142.113 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6720,7 +3974,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 246.38 68.58 0)
+			(at 241.935 140.335 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6729,7 +3983,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 246.38 68.58 0)
+			(at 241.935 140.335 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6738,7 +3992,7 @@
 			)
 		)
 		(property "Potencia" "1W"
-			(at 246.38 68.58 90)
+			(at 241.935 140.335 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6845,7 +4099,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 250.825 35.56 0)
+		(at 195.58 64.135 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6854,7 +4108,7 @@
 		(fields_autoplaced yes)
 		(uuid "5af10149-8ca5-4e60-a259-dbece6ee23e1")
 		(property "Reference" "R?"
-			(at 252.73 34.29 0)
+			(at 197.485 62.865 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6863,7 +4117,7 @@
 			)
 		)
 		(property "Value" "39k"
-			(at 252.73 36.83 0)
+			(at 197.485 65.405 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6872,7 +4126,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 249.047 35.56 90)
+			(at 193.802 64.135 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6881,7 +4135,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 250.825 35.56 0)
+			(at 195.58 64.135 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6890,7 +4144,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.825 35.56 0)
+			(at 195.58 64.135 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6920,402 +4174,34 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 60.325 112.395 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5c491754-2e8b-4c91-b73c-c8658c884dc7")
-		(property "Reference" "#PWR01"
-			(at 60.325 117.475 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 60.198 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 60.325 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.325 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 60.325 112.395 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c013cc31-144f-46e4-801a-40f802c57e61")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 129.54 73.025 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5e314727-7097-4fa9-ac28-5ceb9111653e")
-		(property "Reference" "C?"
-			(at 133.35 71.755 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100p"
-			(at 133.35 74.295 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
-			(at 130.5052 76.835 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 129.54 73.025 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 129.54 73.025 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "09b77b55-a487-4221-84dd-3ada731db656")
-		)
-		(pin "2"
-			(uuid "d01d5b90-b344-424e-91eb-5b7b38b1e034")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "C?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "C39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 69.215 112.395 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "61cde72d-ebcb-442b-97e9-bc2ee858e8d7")
-		(property "Reference" "#PWR01"
-			(at 69.215 117.475 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 69.088 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.215 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.215 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 69.215 112.395 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "84fde7ff-fb3e-42b4-a632-38e23d70ed97")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDDA")
-		(at 118.11 47.625 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "624880da-f571-4f1d-8a9f-8f4189c734e1")
-		(property "Reference" "#PWR05"
-			(at 118.11 51.435 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VDDA"
-			(at 118.11 42.545 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 47.625 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 47.625 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 47.625 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ac0f5e2a-f339-45d5-b723-c9953c8241cd")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 106.68 97.155 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "64d00646-5ba4-4125-88a4-a6ffca76d804")
-		(property "Reference" "C27"
-			(at 106.68 90.17 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1n"
-			(at 106.68 92.71 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4"
-			(at 110.49 96.1898 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 106.68 97.155 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 106.68 97.155 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tension" "3kV"
-			(at 106.68 101.6 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6de6bd50-4b56-4c7c-a7f8-cadeed0a0aba")
-		)
-		(pin "2"
-			(uuid "e51c6227-805a-416b-b1e0-50f902adc979")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 129.54 59.055 0)
-		(mirror y)
+		(at 96.52 67.31 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6709d993-a395-4ce2-82d6-1d8dfaef1086")
-		(property "Reference" "R?"
-			(at 127 57.785 0)
+		(fields_autoplaced yes)
+		(uuid "5cd27fca-f47d-46ac-b7db-42cb9eaa2ea1")
+		(property "Reference" "R21"
+			(at 96.52 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 127 60.325 0)
+		(property "Value" "1k5"
+			(at 96.52 63.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 131.318 59.055 90)
+			(at 96.52 65.532 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7324,7 +4210,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 59.055 0)
+			(at 96.52 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7333,7 +4219,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 129.54 59.055 0)
+			(at 96.52 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7342,18 +4228,12 @@
 			)
 		)
 		(pin "2"
-			(uuid "482948e5-064b-425c-aac3-0651a996b8ef")
+			(uuid "ae164edb-ec08-4695-9b20-ea2e8d6c276a")
 		)
 		(pin "1"
-			(uuid "a84fb150-84bb-4021-ac34-8e4c0d26845a")
+			(uuid "a623dfe9-8d02-42a6-ade5-d5393bad0572")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
 					(reference "R21")
@@ -7363,17 +4243,36 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 118.11 99.695 0)
+		(lib_id "Device:R")
+		(at 129.54 85.09 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6e1cda88-9609-4248-a83a-699853ed1a42")
-		(property "Reference" "#PWR018"
-			(at 118.11 106.045 0)
+		(uuid "614486e9-7a72-4f74-8025-ad2b286326dc")
+		(property "Reference" "R23"
+			(at 127 83.8199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 127 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 127.762 85.09 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7381,25 +4280,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 118.11 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 99.695 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 99.695 0)
+		(property "Datasheet" "~"
+			(at 129.54 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7408,7 +4290,146 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 99.695 0)
+			(at 129.54 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c6280af0-0c8d-4d15-b6db-00f17b388d08")
+		)
+		(pin "1"
+			(uuid "2e79aa3f-fd84-4e49-8496-36b2e32f00d9")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 138.43 50.8 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66166c74-6b8a-46c1-b427-8fcc90e68182")
+		(property "Reference" "R24"
+			(at 138.43 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 138.43 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 138.43 49.022 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ec399837-e412-4f42-a28a-606cd95a55ce")
+		)
+		(pin "1"
+			(uuid "bc85733f-b134-406f-b19a-d997abef2f90")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 262.89 115.57 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b901688-e9c0-46c4-b8ad-870923d6c875")
+		(property "Reference" "#PWR25"
+			(at 269.24 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.065 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7417,35 +4438,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "8bdaf534-d1db-4ff7-b5c6-4b3591643cba")
+			(uuid "a964a112-0d95-4841-bdbc-5b6dda165f2b")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR023")
+					(reference "#PWR25")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 250.825 51.435 0)
+		(lib_id "Device:R")
+		(at 115.57 50.8 90)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6e63dcec-71cc-4174-a51e-3f6c373dae4f")
-		(property "Reference" "#PWR011"
-			(at 250.825 57.785 0)
+		(uuid "6db8b9f2-2fed-4cb6-a8e3-3c6da05fc8a8")
+		(property "Reference" "R22"
+			(at 115.57 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 115.57 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 115.57 49.022 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7453,25 +4485,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 250.825 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 250.825 51.435 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.825 51.435 0)
+		(property "Datasheet" "~"
+			(at 115.57 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7480,7 +4495,76 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.825 51.435 0)
+			(at 115.57 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4200994a-d32e-4664-b667-2660fe96d468")
+		)
+		(pin "1"
+			(uuid "2ab3d2a8-b259-41a2-9cee-12d7d5d5ad08")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 195.58 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e63dcec-71cc-4174-a51e-3f6c373dae4f")
+		(property "Reference" "#PWR011"
+			(at 195.58 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.58 84.455 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7507,35 +4591,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM358")
-		(at 61.595 171.45 0)
-		(unit 3)
+		(lib_id "power:VDDA")
+		(at 161.29 83.82 0)
+		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "79ba29a1-b2fe-4481-8542-b75c85702686")
-		(property "Reference" "U?"
-			(at 60.325 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LM358"
-			(at 60.325 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 61.595 171.45 0)
+		(uuid "7826ffaa-896f-4c9e-babb-60277f70d69d")
+		(property "Reference" "#PWR18"
+			(at 161.29 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7543,8 +4609,25 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
-			(at 61.595 171.45 0)
+		(property "Value" "VDDA"
+			(at 161.29 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7553,7 +4636,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 61.595 171.45 0)
+			(at 161.29 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7562,47 +4645,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "b7828ab6-f416-4176-a7dc-be21823b6d86")
-		)
-		(pin "7"
-			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a2")
-		)
-		(pin "3"
-			(uuid "7fa4d1fd-3805-4a2e-ab7b-a8d3e71f1dfc")
-		)
-		(pin "5"
-			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe604170")
-		)
-		(pin "4"
-			(uuid "8f06ca7e-e596-4e4a-ae41-1e0e165dfedb")
-		)
-		(pin "6"
-			(uuid "4f877c0f-7607-406c-9fbc-208b693624d1")
-		)
-		(pin "2"
-			(uuid "9b924e71-9850-4d25-ba0a-b4dcfd41cbdd")
-		)
-		(pin "8"
-			(uuid "af5aaa1d-4a2a-48d0-8fdb-b44cb6b8dbf5")
+			(uuid "5b187305-ef24-4e1e-83e5-c1bb10760394")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 3)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U6")
-					(unit 3)
+					(reference "#PWR18")
+					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 197.485 71.755 0)
+		(at 193.04 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7610,7 +4666,7 @@
 		(dnp no)
 		(uuid "7abc48c2-352e-4fbe-8bb0-65599bc743d7")
 		(property "Reference" "TP37"
-			(at 195.58 63.5 0)
+			(at 191.135 135.255 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7619,7 +4675,7 @@
 			)
 		)
 		(property "Value" "ICC"
-			(at 195.58 66.04 0)
+			(at 191.135 137.795 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7628,7 +4684,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 202.565 71.755 0)
+			(at 198.12 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7637,7 +4693,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 202.565 71.755 0)
+			(at 198.12 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7646,7 +4702,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 197.485 71.755 0)
+			(at 193.04 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7667,75 +4723,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 36.195 116.205 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7af758b8-3eb8-43e7-b219-5ec210d04fd8")
-		(property "Reference" "TP33"
-			(at 38.1 118.237 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CONTROL"
-			(at 38.1 120.777 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 31.115 116.205 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 31.115 116.205 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 36.195 116.205 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3848720b-3ee0-4add-a739-6cc7bb2351f9")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "TP33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Amplifier_Operational:LM358")
-		(at 245.11 79.375 180)
+		(at 114.3 67.31 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7743,7 +4732,7 @@
 		(dnp no)
 		(uuid "7f9284e9-a29f-4fd4-9bd5-d859d43ee604")
 		(property "Reference" "U?"
-			(at 245.11 89.535 0)
+			(at 114.3 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7751,7 +4740,7 @@
 			)
 		)
 		(property "Value" "LM358"
-			(at 245.11 86.995 0)
+			(at 114.3 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7759,7 +4748,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 245.11 79.375 0)
+			(at 114.3 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7768,7 +4757,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
-			(at 245.11 79.375 0)
+			(at 114.3 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7777,7 +4766,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 79.375 0)
+			(at 114.3 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7789,25 +4778,25 @@
 			(uuid "f1030538-d430-4f0c-b2ea-51b6802253b7")
 		)
 		(pin "7"
-			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a3")
+			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a4")
 		)
 		(pin "3"
 			(uuid "6575479f-6eba-4db8-bbfb-5e1630c3b772")
 		)
 		(pin "5"
-			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe604171")
+			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe604172")
 		)
 		(pin "4"
-			(uuid "e70a20e7-d9fe-4480-97c8-dfde8609533f")
+			(uuid "e70a20e7-d9fe-4480-97c8-dfde86095340")
 		)
 		(pin "6"
-			(uuid "4f877c0f-7607-406c-9fbc-208b693624d2")
+			(uuid "4f877c0f-7607-406c-9fbc-208b693624d3")
 		)
 		(pin "2"
 			(uuid "739433c6-6432-43e0-a794-1da2bb41ce62")
 		)
 		(pin "8"
-			(uuid "575ec607-537c-4075-a560-c2605fc04844")
+			(uuid "575ec607-537c-4075-a560-c2605fc04845")
 		)
 		(instances
 			(project "Feedback-IL300"
@@ -7825,17 +4814,55 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 234.315 132.08 0)
+		(lib_id "Isolator:PC817")
+		(at 81.28 69.85 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "894dfdb6-7fd6-4718-8673-92c8541fc8d1")
-		(property "Reference" "#PWR010"
-			(at 234.315 138.43 0)
+		(uuid "91711f61-346b-4a54-8e94-2d8ed0fcb7ce")
+		(property "Reference" "U5"
+			(at 81.28 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PC817"
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+			(at 86.36 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.soselectronic.cz/a_info/resource/d/pc817.pdf"
+			(at 81.28 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "DC Optocoupler, Vce 35V, CTR 50-300%, DIP-4"
+			(at 81.28 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7843,124 +4870,22 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 234.315 136.525 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "3"
+			(uuid "c995c765-320d-4035-b6c8-06d111f88922")
 		)
-		(property "Footprint" ""
-			(at 234.315 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.315 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 234.315 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ef465262-c183-4f12-8ed8-db2ca75a38ca")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR045")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 75.565 45.72 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8e55515f-a4e8-44e4-84ad-0e711c421439")
-		(property "Reference" "JP7"
-			(at 79.375 47.625 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "5V"
-			(at 79.375 45.085 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 75.565 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 75.565 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 75.565 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "4"
+			(uuid "80a621db-4b43-4ee3-aca5-500cc91479c6")
 		)
 		(pin "2"
-			(uuid "add73132-f0a2-4584-821f-693033c6f93d")
+			(uuid "24872bae-ffba-43b6-ad47-5660fcc75748")
 		)
 		(pin "1"
-			(uuid "552ea00f-cb4a-42a5-af53-e7c009101bf7")
+			(uuid "5786bef8-e728-441f-a6cf-aac1e0cef4a1")
 		)
 		(instances
-			(project "HalfBridge-v1"
+			(project ""
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "JP7")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -7968,7 +4893,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 260.35 15.875 90)
+		(at 205.105 34.925 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7977,7 +4902,7 @@
 		(dnp no)
 		(uuid "946edc40-dff8-4d7c-ade7-4b6adf5297f3")
 		(property "Reference" "JP14"
-			(at 264.16 17.78 90)
+			(at 208.915 36.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7986,7 +4911,7 @@
 			)
 		)
 		(property "Value" "VO"
-			(at 264.16 15.24 90)
+			(at 208.915 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7995,7 +4920,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 260.35 15.875 0)
+			(at 205.105 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8004,7 +4929,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 260.35 15.875 0)
+			(at 205.105 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8013,7 +4938,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 15.875 0)
+			(at 205.105 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8038,152 +4963,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 98.425 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "98bda55d-5087-43b5-b67a-751850b2ffd8")
-		(property "Reference" "#PWR04"
-			(at 98.425 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 98.298 104.775 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 98.425 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 98.425 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 98.425 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "152e9e3c-11b8-4b93-8149-8b59544354dd")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 203.2 149.225 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "98e2f534-8180-445e-a31d-d7dbc1f9a8d9")
-		(property "Reference" "#PWR09"
-			(at 209.55 149.225 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 206.375 149.225 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 149.225 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 149.225 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 203.2 149.225 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7a2558aa-d8a2-4da1-a1fa-f4015f0e448e")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 52.705 185.42 0)
+		(at 50.165 85.09 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8192,7 +4972,7 @@
 		(fields_autoplaced yes)
 		(uuid "998b4ac8-0198-4a5b-afe0-55022086f2ce")
 		(property "Reference" "#PWR02"
-			(at 52.705 190.5 0)
+			(at 50.165 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8201,7 +4981,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 52.578 189.865 0)
+			(at 50.038 89.535 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8209,7 +4989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.705 186.69 0)
+			(at 50.165 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8218,7 +4998,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.705 186.69 0)
+			(at 50.165 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8227,7 +5007,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 52.705 185.42 0)
+			(at 50.165 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8255,32 +5035,35 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 226.06 79.375 90)
+		(at 146.05 57.15 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a09bca38-0208-4a34-87eb-bcd9708fadfd")
-		(property "Reference" "R?"
-			(at 226.06 73.025 90)
+		(uuid "9e9c1784-11e3-420a-b83a-e3510767d9c7")
+		(property "Reference" "R26"
+			(at 144.145 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 226.06 75.565 90)
+		(property "Value" "1M"
+			(at 144.145 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 226.06 81.153 90)
+			(at 147.828 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8289,7 +5072,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 226.06 79.375 0)
+			(at 146.05 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8298,7 +5081,75 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 79.375 0)
+			(at 146.05 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7375b683-71f3-4e75-b8bf-43ec25638368")
+		)
+		(pin "1"
+			(uuid "55207d2d-5ecf-4cfd-a101-d3c0f5e00bf7")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 221.615 151.13 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a09bca38-0208-4a34-87eb-bcd9708fadfd")
+		(property "Reference" "R?"
+			(at 221.615 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 221.615 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 221.615 152.908 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 221.615 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 221.615 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8328,32 +5179,32 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM324")
-		(at 159.385 64.135 180)
-		(unit 4)
+		(lib_id "Amplifier_Operational:LM358")
+		(at 255.27 113.03 180)
+		(unit 2)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ab8cd965-408f-46e9-9183-8f1964bc3a57")
-		(property "Reference" "U?"
-			(at 159.385 73.66 0)
+		(uuid "a115495e-b047-44ed-9732-05763fde7f86")
+		(property "Reference" "U6"
+			(at 255.27 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "LM324"
-			(at 159.385 71.12 0)
+		(property "Value" "LM358"
+			(at 255.27 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "HalfBridge-v1:DIP-14_W7.62mm_LongPads"
-			(at 160.655 66.675 0)
+		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
+			(at 255.27 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8361,8 +5212,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
-			(at 158.115 69.215 0)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
+			(at 255.27 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8371,7 +5222,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 159.385 64.135 0)
+			(at 255.27 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8379,169 +5230,51 @@
 				(hide yes)
 			)
 		)
-		(pin "6"
-			(uuid "1056093c-d255-4f65-828f-666c1ee04943")
-		)
-		(pin "10"
-			(uuid "fa7ea160-08f6-4de6-b00f-56ba28739cc1")
-		)
-		(pin "2"
-			(uuid "188518f7-b630-4e75-9aee-082ac7e0d2a8")
-		)
-		(pin "5"
-			(uuid "95862aa4-39cf-4d18-bade-7a12a31484da")
+		(pin "1"
+			(uuid "513d4bc3-3500-4a3a-9ea9-48918238c1cc")
 		)
 		(pin "7"
-			(uuid "f5f0b9fd-a350-4b4b-bcc7-ca486dd55a97")
-		)
-		(pin "14"
-			(uuid "5ffc3830-edb1-4add-82b8-e2dd354df1eb")
-		)
-		(pin "4"
-			(uuid "e8d6e595-0f6c-4fb6-a4af-df3a5a526b98")
-		)
-		(pin "12"
-			(uuid "7095adbf-01ec-4ca9-bc42-13c8ff0b602c")
-		)
-		(pin "9"
-			(uuid "61ac97c0-9ca5-445d-8e2a-cf5f0deaa478")
+			(uuid "ca78e7bb-8f22-4bb6-a409-a705c05957a5")
 		)
 		(pin "3"
-			(uuid "46bbd554-32c5-4e65-aea7-95070a971a1a")
+			(uuid "abe5e718-e426-4b9b-b0fc-48d402d23cd6")
 		)
-		(pin "13"
-			(uuid "dde9905b-f9a6-498f-ac63-4ba06d90912d")
+		(pin "5"
+			(uuid "6b3ec05d-1ced-4c18-9d07-6092fe604173")
+		)
+		(pin "4"
+			(uuid "e70a20e7-d9fe-4480-97c8-dfde86095341")
+		)
+		(pin "6"
+			(uuid "4f877c0f-7607-406c-9fbc-208b693624d4")
+		)
+		(pin "2"
+			(uuid "74d76fb7-15ad-41e3-9526-970fcc1eb3b3")
 		)
 		(pin "8"
-			(uuid "9796efae-2a42-4f86-9ef6-f6e048cadd83")
-		)
-		(pin "1"
-			(uuid "8e396b03-48e0-491c-a838-380ade6b3026")
-		)
-		(pin "11"
-			(uuid "06ac37d6-591b-46d5-ab6b-67c2b9eebe94")
+			(uuid "575ec607-537c-4075-a560-c2605fc04846")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 4)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U7")
-					(unit 1)
+					(reference "U6")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 191.135 85.09 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b62a7e20-b065-4cb5-8da8-2e4291929784")
-		(property "Reference" "R?"
-			(at 188.595 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4k7"
-			(at 188.595 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 192.913 85.09 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 191.135 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 191.135 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "eb634095-f0eb-4f28-ad1a-0955e1adc832")
-		)
-		(pin "1"
-			(uuid "a150696e-872f-453e-a0f8-93ff1ed5383f")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 83.82 56.515 0)
+		(lib_id "power:GNDPWR")
+		(at 62.23 57.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b8604fb1-efa4-4406-83aa-eeb25aaba25d")
-		(property "Reference" "C?"
-			(at 86.995 55.245 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 86.995 57.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
-			(at 84.7852 60.325 0)
+		(uuid "a46bb8f4-f0f7-450d-bbc7-f58bf123dc5d")
+		(property "Reference" "#PWR26"
+			(at 62.23 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8549,75 +5282,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 83.82 56.515 0)
+		(property "Value" "GNDPWR"
+			(at 62.103 61.595 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 56.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "416d2692-34dc-4456-82f5-fa55e8cc80b4")
-		)
-		(pin "2"
-			(uuid "9f0b5fa3-5c45-40ec-92d6-4ac14afc3b86")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "C?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDDA")
-		(at 113.665 73.66 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bba67ce9-c976-48d5-a6e6-466d201a37dc")
-		(property "Reference" "#PWR06"
-			(at 109.855 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VDDA"
-			(at 116.84 73.66 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 113.665 73.66 0)
+			(at 62.23 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8626,7 +5300,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.665 73.66 0)
+			(at 62.23 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8635,7 +5309,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.665 73.66 0)
+			(at 62.23 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8644,53 +5318,45 @@
 			)
 		)
 		(pin "1"
-			(uuid "e78e40ed-de8f-4c47-b42c-b63eb76c3d58")
+			(uuid "d8fac38c-40bf-4d8e-9127-2d79807c8c72")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR021")
+					(reference "#PWR26")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 201.295 53.34 90)
-		(mirror x)
-		(unit 1)
+		(lib_id "Amplifier_Operational:LM358")
+		(at 127 172.72 0)
+		(mirror y)
+		(unit 3)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bdb3ea07-3f7a-493f-a3f0-8b6226a2e6d5")
-		(property "Reference" "JP15"
-			(at 205.105 55.245 90)
+		(uuid "a784060f-6e96-4e72-82f0-0b206b08dfdc")
+		(property "Reference" "U6"
+			(at 134.0757 171.1514 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "ICC"
-			(at 205.105 52.705 90)
+		(property "Value" "LM358"
+			(at 134.0757 173.6914 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 201.295 53.34 0)
+		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
+			(at 127 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8698,8 +5364,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 201.295 53.34 0)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
+			(at 127 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8708,7 +5374,227 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.295 53.34 0)
+			(at 127 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "513d4bc3-3500-4a3a-9ea9-48918238c1cd")
+		)
+		(pin "7"
+			(uuid "ae3b38f0-4ba3-4d29-9bd4-d09fb47231da")
+		)
+		(pin "3"
+			(uuid "abe5e718-e426-4b9b-b0fc-48d402d23cd7")
+		)
+		(pin "5"
+			(uuid "28ae4f02-5be6-45e7-b502-8e878b873a03")
+		)
+		(pin "4"
+			(uuid "9a89713f-fbe0-4a7f-a4e1-0603229925ba")
+		)
+		(pin "6"
+			(uuid "bf3fd9ca-61fe-4058-a45d-58bbcfcfd56c")
+		)
+		(pin "2"
+			(uuid "74d76fb7-15ad-41e3-9526-970fcc1eb3b4")
+		)
+		(pin "8"
+			(uuid "7e334b83-9d37-4e93-a22d-53acc09c17cd")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "U6")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 62.23 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1f6eaba-5d7f-4e28-8a49-1ca164c4fca8")
+		(property "Reference" "#PWR23"
+			(at 62.23 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 62.103 89.535 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f18baeb-b11f-4ee6-bb01-8b4c8e1458ca")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "#PWR23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 72.39 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b66bf3a0-93e5-475a-ae31-1bdfade13344")
+		(property "Reference" "#PWR22"
+			(at 72.39 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 72.263 89.535 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 72.39 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5f25d6ca-9091-4198-bd4a-056ec76faca2")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "#PWR22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 196.85 125.095 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bdb3ea07-3f7a-493f-a3f0-8b6226a2e6d5")
+		(property "Reference" "JP15"
+			(at 200.66 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "ICC"
+			(at 200.66 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
+			(at 196.85 125.095 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 196.85 125.095 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 125.095 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8732,80 +5618,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 243.205 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be6b3b10-77a3-406c-9861-85c72da7a48a")
-		(property "Reference" "#PWR010"
-			(at 243.205 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 243.205 136.525 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.205 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.205 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 243.205 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e8419b9b-1401-4296-88b4-8cd0f6d23a8f")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Amplifier_Operational:LM358")
-		(at 195.58 151.765 0)
+		(at 139.7 97.79 0)
 		(mirror y)
 		(unit 2)
 		(exclude_from_sim no)
@@ -8814,7 +5628,7 @@
 		(dnp no)
 		(uuid "be73aaf2-a38c-4731-9522-3762b92bb3cb")
 		(property "Reference" "U?"
-			(at 195.58 142.24 0)
+			(at 139.7 88.265 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8822,7 +5636,7 @@
 			)
 		)
 		(property "Value" "LM358"
-			(at 195.58 144.78 0)
+			(at 139.7 90.805 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8830,7 +5644,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
-			(at 195.58 151.765 0)
+			(at 139.7 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8839,7 +5653,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
-			(at 195.58 151.765 0)
+			(at 139.7 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8848,7 +5662,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 151.765 0)
+			(at 139.7 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8896,35 +5710,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 250.825 47.625 0)
-		(unit 1)
+		(lib_id "Amplifier_Operational:LM358")
+		(at 115.57 172.72 0)
+		(mirror y)
+		(unit 3)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c35a406a-91e0-4830-9296-c2ea2212a6fa")
-		(property "Reference" "R?"
-			(at 252.73 46.355 0)
+		(uuid "befaccf4-6dc6-4eb4-8d66-33c79ae3613a")
+		(property "Reference" "U4"
+			(at 122.6457 171.1514 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 252.73 48.895 0)
+		(property "Value" "LM358"
+			(at 122.6457 173.6914 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 249.047 47.625 90)
+		(property "Footprint" "HalfBridge-v1:DIP-8_W7.62mm_LongPads"
+			(at 115.57 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8932,8 +5744,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 250.825 47.625 0)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
+			(at 115.57 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8942,7 +5754,95 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.825 47.625 0)
+			(at 115.57 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "513d4bc3-3500-4a3a-9ea9-48918238c1ce")
+		)
+		(pin "7"
+			(uuid "ae3b38f0-4ba3-4d29-9bd4-d09fb47231db")
+		)
+		(pin "3"
+			(uuid "abe5e718-e426-4b9b-b0fc-48d402d23cd8")
+		)
+		(pin "5"
+			(uuid "28ae4f02-5be6-45e7-b502-8e878b873a04")
+		)
+		(pin "4"
+			(uuid "e70a20e7-d9fe-4480-97c8-dfde86095342")
+		)
+		(pin "6"
+			(uuid "bf3fd9ca-61fe-4058-a45d-58bbcfcfd56d")
+		)
+		(pin "2"
+			(uuid "74d76fb7-15ad-41e3-9526-970fcc1eb3b5")
+		)
+		(pin "8"
+			(uuid "575ec607-537c-4075-a560-c2605fc04847")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "U4")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 195.58 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c35a406a-91e0-4830-9296-c2ea2212a6fa")
+		(property "Reference" "R?"
+			(at 197.485 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 197.485 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 193.802 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 195.58 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8972,17 +5872,36 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 87.63 100.33 0)
+		(lib_id "Device:R")
+		(at 161.29 88.9 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c3f87e32-71e0-4ca1-96fe-545d7cda60a7")
-		(property "Reference" "#PWR01"
-			(at 87.63 105.41 0)
+		(uuid "c4a0e849-d954-46d5-91c3-966222cc528f")
+		(property "Reference" "R27"
+			(at 159.385 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 159.385 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 163.068 88.9 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8990,97 +5909,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDPWR"
-			(at 87.503 104.775 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 87.63 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "963fe549-8ad0-4d95-88db-37862dd664d7")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 83.82 61.595 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c413f3f4-aa38-490e-8e1b-768598e7afd8")
-		(property "Reference" "#PWR03"
-			(at 83.82 66.675 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 83.693 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 62.865 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 62.865 0)
+		(property "Datasheet" "~"
+			(at 161.29 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9089,144 +5919,32 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 61.595 0)
+			(at 161.29 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "1"
-			(uuid "a00761fd-4848-4929-99fa-55b5a8878e7b")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LM324")
-		(at 236.22 38.735 180)
-		(unit 2)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c70d41b0-9c13-4a53-89c7-539a166c97d4")
-		(property "Reference" "U?"
-			(at 236.22 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM324"
-			(at 236.22 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-14_W7.62mm_LongPads"
-			(at 237.49 41.275 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
-			(at 234.95 43.815 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 236.22 38.735 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "a3f60859-d740-465c-b224-bb7ef053dbe4")
-		)
-		(pin "10"
-			(uuid "fa7ea160-08f6-4de6-b00f-56ba28739cc3")
 		)
 		(pin "2"
-			(uuid "188518f7-b630-4e75-9aee-082ac7e0d2aa")
-		)
-		(pin "5"
-			(uuid "36052d80-9d0f-4388-ba42-6ba1a3983799")
-		)
-		(pin "7"
-			(uuid "a4eb5ece-c319-4d1c-8af4-17901a5c50d6")
-		)
-		(pin "14"
-			(uuid "13ca0898-926b-4e35-8757-1a604283670f")
-		)
-		(pin "4"
-			(uuid "e8d6e595-0f6c-4fb6-a4af-df3a5a526b9a")
-		)
-		(pin "12"
-			(uuid "26432e2e-3c9a-4404-9b75-ccdc1963b607")
-		)
-		(pin "9"
-			(uuid "61ac97c0-9ca5-445d-8e2a-cf5f0deaa47a")
-		)
-		(pin "3"
-			(uuid "46bbd554-32c5-4e65-aea7-95070a971a1c")
-		)
-		(pin "13"
-			(uuid "ac1ad3b7-a235-4008-9383-f23957f2345e")
-		)
-		(pin "8"
-			(uuid "9796efae-2a42-4f86-9ef6-f6e048cadd85")
+			(uuid "e0c8c9ef-eb59-451d-9681-177b18181368")
 		)
 		(pin "1"
-			(uuid "8e396b03-48e0-491c-a838-380ade6b3028")
-		)
-		(pin "11"
-			(uuid "06ac37d6-591b-46d5-ab6b-67c2b9eebe96")
+			(uuid "06adaef8-8285-4a49-874c-013b6e08fd0c")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 2)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U7")
-					(unit 4)
+					(reference "R27")
+					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 207.645 81.915 0)
+		(at 203.2 153.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9235,7 +5953,7 @@
 		(fields_autoplaced yes)
 		(uuid "ca332e48-7a5a-447d-8967-4fa083b3dc75")
 		(property "Reference" "#PWR012"
-			(at 207.645 88.265 0)
+			(at 203.2 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9244,7 +5962,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.645 86.36 0)
+			(at 203.2 158.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9252,7 +5970,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.645 81.915 0)
+			(at 203.2 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9261,7 +5979,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.645 81.915 0)
+			(at 203.2 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9270,7 +5988,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 207.645 81.915 0)
+			(at 203.2 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9298,7 +6016,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 207.645 65.405 0)
+		(at 203.2 137.16 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9308,7 +6026,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd943b9f-b9fa-48ca-a873-0cbf3aec609f")
 		(property "Reference" "R?"
-			(at 205.74 64.135 0)
+			(at 201.295 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9317,7 +6035,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 205.74 66.675 0)
+			(at 201.295 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9326,7 +6044,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 209.423 65.405 90)
+			(at 204.978 137.16 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9335,7 +6053,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 207.645 65.405 0)
+			(at 203.2 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9344,7 +6062,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 207.645 65.405 0)
+			(at 203.2 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9375,7 +6093,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 259.715 100.965 90)
+		(at 164.465 45.72 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9384,7 +6102,7 @@
 		(dnp no)
 		(uuid "d1f2993d-1d8b-4a4f-8b59-9581159da752")
 		(property "Reference" "JP11"
-			(at 263.525 102.87 90)
+			(at 168.275 47.625 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9393,7 +6111,7 @@
 			)
 		)
 		(property "Value" "SETP"
-			(at 263.525 100.33 90)
+			(at 168.275 45.085 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9402,7 +6120,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 259.715 100.965 0)
+			(at 164.465 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9411,7 +6129,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 259.715 100.965 0)
+			(at 164.465 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9420,7 +6138,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.715 100.965 0)
+			(at 164.465 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9444,151 +6162,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 69.215 108.585 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d30e3c86-566e-46cd-a8e6-15367eb2b09c")
-		(property "Reference" "R?"
-			(at 71.12 107.315 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "180k"
-			(at 71.12 109.855 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 67.437 108.585 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 69.215 108.585 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 69.215 108.585 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "bc2cf0a8-93a2-4bd2-87c5-ebbddb568576")
-		)
-		(pin "1"
-			(uuid "0826b6fe-4ad1-4f7a-b5d8-488dfc61ec5d")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 87.63 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d54ed082-ad6a-4179-918f-4604e02bdbb4")
-		(property "Reference" "TP34"
-			(at 90.17 72.898 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VFB2"
-			(at 90.17 75.438 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 92.71 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 92.71 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 87.63 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6b5ace2c-132b-4ed5-85b1-1863563a4713")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "TP34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 250.825 100.965 0)
+		(at 146.05 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9597,7 +6172,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8dfe4b8-b729-451f-9a5c-0a41b6b18119")
 		(property "Reference" "TP40"
-			(at 252.73 96.393 0)
+			(at 147.955 42.418 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9606,7 +6181,7 @@
 			)
 		)
 		(property "Value" "DAC"
-			(at 252.73 98.933 0)
+			(at 147.955 44.958 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9615,7 +6190,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 255.905 100.965 0)
+			(at 151.13 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9624,7 +6199,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 255.905 100.965 0)
+			(at 151.13 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9633,7 +6208,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.825 100.965 0)
+			(at 146.05 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9654,35 +6229,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.755 106.68 0)
+		(lib_id "power:VSSA")
+		(at 118.11 184.15 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dae0a641-43f6-4d18-8ec9-2daa2f520293")
-		(property "Reference" "TP38"
-			(at 200.66 102.108 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "KDAC"
-			(at 200.66 104.648 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 203.835 106.68 0)
+		(uuid "d9a25a4b-7a41-404c-bf7e-54c23bf29bf9")
+		(property "Reference" "#PWR42"
+			(at 118.11 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9690,142 +6247,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 203.835 106.68 0)
+		(property "Value" "VSSA"
+			(at 118.11 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 198.755 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3aa46ea8-c60e-4f16-8084-93941a1f6c7b")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "TP38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 243.205 128.27 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dbbf8a27-99d4-42a3-b177-1c0382e028b9")
-		(property "Reference" "R?"
-			(at 245.11 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "180k"
-			(at 245.11 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 244.983 128.27 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 243.205 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 243.205 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "46df9974-3674-4cdf-b1ef-8f92e66dded4")
-		)
-		(pin "1"
-			(uuid "639c9a19-9ad5-4d50-8291-c6556d718968")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 255.27 81.915 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e129f8ef-e1e3-4b61-a7e0-2de31b7102c6")
-		(property "Reference" "#PWR016"
-			(at 261.62 81.915 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 258.445 81.915 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 81.915 0)
+			(at 118.11 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9834,7 +6265,73 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 81.915 0)
+			(at 118.11 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VSSA\""
+			(at 118.11 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1f68d6ef-dea4-446f-b984-2e69c002ac3e")
+		)
+		(instances
+			(project ""
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "#PWR42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd099fc3-4288-4b15-b050-cd5ee66d7e0d")
+		(property "Reference" "#PWR21"
+			(at 88.9 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9843,7 +6340,74 @@
 			)
 		)
 		(property "Description" ""
-			(at 255.27 81.915 0)
+			(at 88.9 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1dedfa5d-43c8-41b2-8592-121eec9ad513")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "#PWR21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 250.825 153.67 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e129f8ef-e1e3-4b61-a7e0-2de31b7102c6")
+		(property "Reference" "#PWR016"
+			(at 257.175 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 254 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.825 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.825 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 250.825 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9870,81 +6434,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 160.655 46.99 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e3df52b4-1d4f-4359-981b-b938ea133faa")
-		(property "Reference" "R?"
-			(at 160.655 40.64 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 160.655 43.18 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 160.655 48.768 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.655 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 160.655 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "78e16306-7e01-484f-8527-34a2e7711eb2")
-		)
-		(pin "2"
-			(uuid "cc843c09-212c-4378-a96a-37ef40ca7696")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 258.445 71.755 90)
+		(at 254 143.51 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9953,7 +6444,7 @@
 		(dnp no)
 		(uuid "e4e53dac-8e99-491b-84b3-40fb07e8ccda")
 		(property "Reference" "JP10"
-			(at 262.255 73.66 90)
+			(at 257.81 145.415 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9962,7 +6453,7 @@
 			)
 		)
 		(property "Value" "IS"
-			(at 262.255 71.12 90)
+			(at 257.81 142.875 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9971,7 +6462,7 @@
 			)
 		)
 		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 258.445 71.755 0)
+			(at 254 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9980,7 +6471,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 258.445 71.755 0)
+			(at 254 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9989,7 +6480,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 258.445 71.755 0)
+			(at 254 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10007,6 +6498,77 @@
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
 					(reference "JP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 62.23 52.07 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9525b88-3e21-4724-aba2-5edec5a5a120")
+		(property "Reference" "C27"
+			(at 58.42 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 58.42 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+			(at 61.2648 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 62.23 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "84c8ce55-7a67-471c-8d36-d2e038109b9e")
+		)
+		(pin "2"
+			(uuid "56952fcb-ba60-4854-9725-32fe8c23b147")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -10090,239 +6652,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 144.78 157.48 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "effaa2a7-1a4c-414b-a1d4-0637e9b14688")
-		(property "Reference" "JP9"
-			(at 148.59 159.385 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "VDDA"
-			(at 148.59 156.845 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:PinHeader_1x02_P2.54mm_Vertical"
-			(at 144.78 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 144.78 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 144.78 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "37f70f1b-af60-4954-96db-f1360ecc775f")
-		)
-		(pin "1"
-			(uuid "3c2a916e-693b-42d1-b4cc-81e35a6f1567")
-		)
-		(instances
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "JP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 98.425 86.995 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f1fb8905-7db2-493a-b23c-bc90e902d69d")
-		(property "Reference" "RFB?"
-			(at 100.33 85.725 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "33k"
-			(at 100.33 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 96.647 86.995 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 98.425 86.995 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 98.425 86.995 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bcea4356-772a-468a-9cee-f47ceacec36f")
-		)
-		(pin "2"
-			(uuid "137dcbbc-aaf5-4189-b632-ac4f5c28b3c1")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "RFB?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "RFB1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 60.325 98.425 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f4944098-b136-425d-91b6-f2298e656411")
-		(property "Reference" "R?"
-			(at 62.23 97.155 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "12k"
-			(at 62.23 99.695 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:HB_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 58.547 98.425 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 60.325 98.425 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 60.325 98.425 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "33ee43ae-af9c-46b5-8ff0-9077b8c0f9f0")
-		)
-		(pin "1"
-			(uuid "3ed613fe-3a83-4a6f-a0f5-e480168cfb90")
-		)
-		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-			(project "HalfBridge-v1"
-				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 139.065 184.15 0)
+		(at 161.29 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f588b5f4-37dc-422c-9b9f-6d3c74ea85ff")
-		(property "Reference" "#PWR09"
-			(at 139.065 190.5 0)
+		(uuid "f13a9347-eeed-443b-9589-79bef6108512")
+		(property "Reference" "#PWR17"
+			(at 161.29 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10331,7 +6671,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.065 188.595 0)
+			(at 161.29 108.585 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10339,7 +6679,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.065 184.15 0)
+			(at 161.29 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10348,7 +6688,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.065 184.15 0)
+			(at 161.29 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10357,7 +6697,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.065 184.15 0)
+			(at 161.29 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10366,53 +6706,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b95b7c6-5a56-4700-a962-89ccb6ed77a7")
+			(uuid "24d72ab4-33fa-43d7-934f-8382e7025ad0")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "#PWR025")
+					(reference "#PWR17")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 258.445 38.735 0)
+		(lib_id "Device:C")
+		(at 62.23 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7a6f669-c89a-4c71-8585-bc7350d0a08e")
-		(property "Reference" "TP41"
-			(at 260.35 34.163 0)
+		(uuid "f6fda841-600f-4ba8-8979-10adc3bd4aff")
+		(property "Reference" "C36"
+			(at 58.42 78.7399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "KVO"
-			(at 260.35 36.703 0)
+		(property "Value" "1n"
+			(at 58.42 81.2799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 263.525 38.735 0)
+		(property "Footprint" "HalfBridge-v1:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+			(at 63.1952 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10421,7 +6754,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 263.525 38.735 0)
+			(at 62.23 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10430,7 +6763,77 @@
 			)
 		)
 		(property "Description" ""
-			(at 258.445 38.735 0)
+			(at 62.23 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7aab4873-1388-416f-9a48-8f02ba9d043e")
+		)
+		(pin "2"
+			(uuid "f44c6fdd-0bf8-45db-9dac-0caae0cbe7a3")
+		)
+		(instances
+			(project "HalfBridge-v1"
+				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 204.47 69.85 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f7a6f669-c89a-4c71-8585-bc7350d0a08e")
+		(property "Reference" "TP41"
+			(at 209.55 68.5799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "KVO"
+			(at 209.55 71.1199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
+			(at 204.47 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 204.47 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10451,34 +6854,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM324")
-		(at 225.425 108.585 0)
-		(mirror y)
+		(lib_id "power:GND")
+		(at 146.05 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fe85447a-f0ce-459b-b544-61080e99fe9f")
-		(property "Reference" "U?"
-			(at 225.425 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM324"
-			(at 225.425 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "HalfBridge-v1:DIP-14_W7.62mm_LongPads"
-			(at 226.695 106.045 0)
+		(uuid "fe4669c3-9f5d-45e9-95be-3752b3bbcd68")
+		(property "Reference" "#PWR20"
+			(at 146.05 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10486,8 +6872,25 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
-			(at 224.155 103.505 0)
+		(property "Value" "GND"
+			(at 146.05 65.405 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10496,7 +6899,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 225.425 108.585 0)
+			(at 146.05 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10504,66 +6907,21 @@
 				(hide yes)
 			)
 		)
-		(pin "6"
-			(uuid "1056093c-d255-4f65-828f-666c1ee04946")
-		)
-		(pin "10"
-			(uuid "fa7ea160-08f6-4de6-b00f-56ba28739cc5")
-		)
-		(pin "2"
-			(uuid "41f98510-0b91-45ef-9485-0302797057c8")
-		)
-		(pin "5"
-			(uuid "95862aa4-39cf-4d18-bade-7a12a31484dd")
-		)
-		(pin "7"
-			(uuid "f5f0b9fd-a350-4b4b-bcc7-ca486dd55a9a")
-		)
-		(pin "14"
-			(uuid "13ca0898-926b-4e35-8757-1a6042836710")
-		)
-		(pin "4"
-			(uuid "e8d6e595-0f6c-4fb6-a4af-df3a5a526b9c")
-		)
-		(pin "12"
-			(uuid "26432e2e-3c9a-4404-9b75-ccdc1963b608")
-		)
-		(pin "9"
-			(uuid "61ac97c0-9ca5-445d-8e2a-cf5f0deaa47c")
-		)
-		(pin "3"
-			(uuid "179c0593-604f-40bb-8f01-889739e2e0b9")
-		)
-		(pin "13"
-			(uuid "ac1ad3b7-a235-4008-9383-f23957f2345f")
-		)
-		(pin "8"
-			(uuid "9796efae-2a42-4f86-9ef6-f6e048cadd87")
-		)
 		(pin "1"
-			(uuid "80f4ea37-396e-4a11-8722-5b0ff6af0356")
-		)
-		(pin "11"
-			(uuid "06ac37d6-591b-46d5-ab6b-67c2b9eebe98")
+			(uuid "0bdf1595-585c-4c07-a649-c45ba4b30bdf")
 		)
 		(instances
-			(project "Feedback-IL300"
-				(path "/2c723db3-423d-498d-8e4a-7ab2b7e0133e"
-					(reference "U?")
-					(unit 1)
-				)
-			)
 			(project "HalfBridge-v1"
 				(path "/d0c7eeca-5102-43e8-b2da-40b8c3917108/5539e0ef-1551-4ff5-9dd1-4e3c68103935"
-					(reference "U7")
-					(unit 3)
+					(reference "#PWR20")
+					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 234.95 68.58 0)
+		(at 230.505 140.335 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10572,7 +6930,7 @@
 		(fields_autoplaced yes)
 		(uuid "ffa05953-b64b-4e73-8424-6578f061503e")
 		(property "Reference" "TP39"
-			(at 237.49 64.008 0)
+			(at 233.045 135.763 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10581,7 +6939,7 @@
 			)
 		)
 		(property "Value" "KIS"
-			(at 237.49 66.548 0)
+			(at 233.045 138.303 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10590,7 +6948,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
-			(at 240.03 68.58 0)
+			(at 235.585 140.335 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10599,7 +6957,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 240.03 68.58 0)
+			(at 235.585 140.335 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10608,7 +6966,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 68.58 0)
+			(at 230.505 140.335 0)
 			(effects
 				(font
 					(size 1.27 1.27)
